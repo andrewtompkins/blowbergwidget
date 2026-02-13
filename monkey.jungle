@@ -1,0 +1,6 @@
+project.manifest = manifest.xml
+
+#fr945.resourcePath= resources;resources-comp
+fr955.resourcePath= resources;resources-comp
+fr965.resourcePath= resources;resources-comp
+fr255.resourcePath= resources;resources-comp

@@ -1,0 +1,994 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="1" lineNum="7" parent="globals/blowberg_widgetApp" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="2" lineNum="9" parent="globals/CompPubServiceDelegate" pc="268435472" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/bin/gen/006-B3992-00/source/Rez.mcgen" id="3" lineNum="8" parent="globals/BackgroundRez" pc="268435484" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="4" lineNum="55" parent="globals/blowberg_widgetApp" pc="268435504" symbol="onStart"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="5" lineNum="80" parent="globals/blowberg_widgetApp" pc="268435507" symbol="getServiceDelegate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="5" lineNum="81" parent="globals/blowberg_widgetApp" pc="268435509" symbol="getServiceDelegate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="6" lineNum="69" parent="globals/blowberg_widgetApp" pc="268435535" symbol="getInitialView"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="6" lineNum="71" parent="globals/blowberg_widgetApp" pc="268435537" symbol="getInitialView"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="7" lineNum="11" parent="globals/blowberg_widgetApp" pc="268435563" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="7" lineNum="12" parent="globals/blowberg_widgetApp" pc="268435565" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="7" lineNum="14" parent="globals/blowberg_widgetApp" pc="268435577" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="8" lineNum="63" parent="globals/blowberg_widgetApp" pc="268435597" symbol="onBackgroundData"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="9" lineNum="75" parent="globals/blowberg_widgetApp" pc="268435600" symbol="getGlanceView"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="9" lineNum="77" parent="globals/blowberg_widgetApp" pc="268435602" symbol="getGlanceView"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="21" parent="globals/blowberg_widgetApp" pc="268435628" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="22" parent="globals/blowberg_widgetApp" pc="268435631" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="24" parent="globals/blowberg_widgetApp" pc="268435639" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="25" parent="globals/blowberg_widgetApp" pc="268435645" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="29" parent="globals/blowberg_widgetApp" pc="268435649" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="30" parent="globals/blowberg_widgetApp" pc="268435665" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="31" parent="globals/blowberg_widgetApp" pc="268435683" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="34" parent="globals/blowberg_widgetApp" pc="268435687" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="35" parent="globals/blowberg_widgetApp" pc="268435704" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="36" parent="globals/blowberg_widgetApp" pc="268435714" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="37" parent="globals/blowberg_widgetApp" pc="268435734" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="38" parent="globals/blowberg_widgetApp" pc="268435745" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="39" parent="globals/blowberg_widgetApp" pc="268435765" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="42" parent="globals/blowberg_widgetApp" pc="268435776" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="46" parent="globals/blowberg_widgetApp" pc="268435793" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="47" parent="globals/blowberg_widgetApp" pc="268435803" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="48" parent="globals/blowberg_widgetApp" pc="268435823" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="49" parent="globals/blowberg_widgetApp" pc="268435834" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="10" lineNum="50" parent="globals/blowberg_widgetApp" pc="268435854" symbol="phoneMessageCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="11" lineNum="60" parent="globals/blowberg_widgetApp" pc="268435866" symbol="onStop"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="89" parent="globals/CompPubServiceDelegate" pc="268435869" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="90" parent="globals/CompPubServiceDelegate" pc="268435872" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="94" parent="globals/CompPubServiceDelegate" pc="268435881" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="97" parent="globals/CompPubServiceDelegate" pc="268435888" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="99" parent="globals/CompPubServiceDelegate" pc="268435892" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="100" parent="globals/CompPubServiceDelegate" pc="268435905" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="102" parent="globals/CompPubServiceDelegate" pc="268435932" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="103" parent="globals/CompPubServiceDelegate" pc="268435939" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="104" parent="globals/CompPubServiceDelegate" pc="268435949" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="106" parent="globals/CompPubServiceDelegate" pc="268435959" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="108" parent="globals/CompPubServiceDelegate" pc="268435975" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="109" parent="globals/CompPubServiceDelegate" pc="268435983" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="112" parent="globals/CompPubServiceDelegate" pc="268435996" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="115" parent="globals/CompPubServiceDelegate" pc="268436018" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="118" parent="globals/CompPubServiceDelegate" pc="268436048" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="119" parent="globals/CompPubServiceDelegate" pc="268436057" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="120" parent="globals/CompPubServiceDelegate" pc="268436077" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="122" parent="globals/CompPubServiceDelegate" pc="268436110" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="126" parent="globals/CompPubServiceDelegate" pc="268436128" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="12" lineNum="127" parent="globals/CompPubServiceDelegate" pc="268436149" symbol="macwindResponseCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="13" lineNum="174" parent="globals/CompPubServiceDelegate" pc="268436165" symbol="pad2"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="13" lineNum="175" parent="globals/CompPubServiceDelegate" pc="268436167" symbol="pad2"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="13" lineNum="175" parent="globals/CompPubServiceDelegate" pc="268436175" symbol="pad2"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="13" lineNum="176" parent="globals/CompPubServiceDelegate" pc="268436187" symbol="pad2"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="283" parent="globals/CompPubServiceDelegate" pc="268436196" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="285" parent="globals/CompPubServiceDelegate" pc="268436199" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="286" parent="globals/CompPubServiceDelegate" pc="268436226" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="289" parent="globals/CompPubServiceDelegate" pc="268436236" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="290" parent="globals/CompPubServiceDelegate" pc="268436239" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="291" parent="globals/CompPubServiceDelegate" pc="268436255" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="292" parent="globals/CompPubServiceDelegate" pc="268436284" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="293" parent="globals/CompPubServiceDelegate" pc="268436287" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="296" parent="globals/CompPubServiceDelegate" pc="268436303" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="297" parent="globals/CompPubServiceDelegate" pc="268436309" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="301" parent="globals/CompPubServiceDelegate" pc="268436322" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="302" parent="globals/CompPubServiceDelegate" pc="268436326" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="303" parent="globals/CompPubServiceDelegate" pc="268436342" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="304" parent="globals/CompPubServiceDelegate" pc="268436371" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="305" parent="globals/CompPubServiceDelegate" pc="268436375" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="309" parent="globals/CompPubServiceDelegate" pc="268436391" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="310" parent="globals/CompPubServiceDelegate" pc="268436394" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="311" parent="globals/CompPubServiceDelegate" pc="268436401" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="315" parent="globals/CompPubServiceDelegate" pc="268436419" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="316" parent="globals/CompPubServiceDelegate" pc="268436427" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="317" parent="globals/CompPubServiceDelegate" pc="268436437" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="14" lineNum="320" parent="globals/CompPubServiceDelegate" pc="268436447" symbol="floatToString6"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="324" parent="globals/CompPubServiceDelegate" pc="268436450" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="325" parent="globals/CompPubServiceDelegate" pc="268436453" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="326" parent="globals/CompPubServiceDelegate" pc="268436457" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="328" parent="globals/CompPubServiceDelegate" pc="268436464" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="329" parent="globals/CompPubServiceDelegate" pc="268436473" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="331" parent="globals/CompPubServiceDelegate" pc="268436484" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="332" parent="globals/CompPubServiceDelegate" pc="268436500" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="333" parent="globals/CompPubServiceDelegate" pc="268436511" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="334" parent="globals/CompPubServiceDelegate" pc="268436523" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="336" parent="globals/CompPubServiceDelegate" pc="268436533" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="341" parent="globals/CompPubServiceDelegate" pc="268436553" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="15" lineNum="343" parent="globals/CompPubServiceDelegate" pc="268436565" symbol="splitString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="59" parent="globals/CompPubServiceDelegate" pc="268436568" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="60" parent="globals/CompPubServiceDelegate" pc="268436571" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="61" parent="globals/CompPubServiceDelegate" pc="268436578" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="62" parent="globals/CompPubServiceDelegate" pc="268436594" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="63" parent="globals/CompPubServiceDelegate" pc="268436601" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="64" parent="globals/CompPubServiceDelegate" pc="268436638" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="65" parent="globals/CompPubServiceDelegate" pc="268436654" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="67" parent="globals/CompPubServiceDelegate" pc="268436667" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="16" lineNum="69" parent="globals/CompPubServiceDelegate" pc="268436684" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="179" parent="globals/CompPubServiceDelegate" pc="268436687" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="183" parent="globals/CompPubServiceDelegate" pc="268436690" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="184" parent="globals/CompPubServiceDelegate" pc="268436718" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="187" parent="globals/CompPubServiceDelegate" pc="268436741" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="189" parent="globals/CompPubServiceDelegate" pc="268436757" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="190" parent="globals/CompPubServiceDelegate" pc="268436763" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="194" parent="globals/CompPubServiceDelegate" pc="268436768" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="195" parent="globals/CompPubServiceDelegate" pc="268436782" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="198" parent="globals/CompPubServiceDelegate" pc="268436791" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="199" parent="globals/CompPubServiceDelegate" pc="268436812" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="202" parent="globals/CompPubServiceDelegate" pc="268436821" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="203" parent="globals/CompPubServiceDelegate" pc="268436838" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="205" parent="globals/CompPubServiceDelegate" pc="268436855" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="206" parent="globals/CompPubServiceDelegate" pc="268436868" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="207" parent="globals/CompPubServiceDelegate" pc="268436878" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="208" parent="globals/CompPubServiceDelegate" pc="268436891" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="17" lineNum="211" parent="globals/CompPubServiceDelegate" pc="268436897" symbol="parseTimeToDecimal"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="18" lineNum="168" parent="globals/CompPubServiceDelegate" pc="268436909" symbol="getTodayString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="18" lineNum="169" parent="globals/CompPubServiceDelegate" pc="268436912" symbol="getTodayString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="18" lineNum="170" parent="globals/CompPubServiceDelegate" pc="268436924" symbol="getTodayString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="18" lineNum="171" parent="globals/CompPubServiceDelegate" pc="268436941" symbol="getTodayString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="214" parent="globals/CompPubServiceDelegate" pc="268436990" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="216" parent="globals/CompPubServiceDelegate" pc="268436993" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="217" parent="globals/CompPubServiceDelegate" pc="268437005" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="219" parent="globals/CompPubServiceDelegate" pc="268437015" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="222" parent="globals/CompPubServiceDelegate" pc="268437019" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="223" parent="globals/CompPubServiceDelegate" pc="268437031" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="225" parent="globals/CompPubServiceDelegate" pc="268437048" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="227" parent="globals/CompPubServiceDelegate" pc="268437098" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="230" parent="globals/CompPubServiceDelegate" pc="268437102" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="231" parent="globals/CompPubServiceDelegate" pc="268437118" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="232" parent="globals/CompPubServiceDelegate" pc="268437142" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="233" parent="globals/CompPubServiceDelegate" pc="268437146" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="237" parent="globals/CompPubServiceDelegate" pc="268437162" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="238" parent="globals/CompPubServiceDelegate" pc="268437170" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="242" parent="globals/CompPubServiceDelegate" pc="268437179" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="243" parent="globals/CompPubServiceDelegate" pc="268437186" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="244" parent="globals/CompPubServiceDelegate" pc="268437202" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="245" parent="globals/CompPubServiceDelegate" pc="268437214" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="246" parent="globals/CompPubServiceDelegate" pc="268437229" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="247" parent="globals/CompPubServiceDelegate" pc="268437250" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="248" parent="globals/CompPubServiceDelegate" pc="268437260" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="253" parent="globals/CompPubServiceDelegate" pc="268437303" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="254" parent="globals/CompPubServiceDelegate" pc="268437316" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="255" parent="globals/CompPubServiceDelegate" pc="268437332" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="256" parent="globals/CompPubServiceDelegate" pc="268437339" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="257" parent="globals/CompPubServiceDelegate" pc="268437360" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="258" parent="globals/CompPubServiceDelegate" pc="268437370" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="262" parent="globals/CompPubServiceDelegate" pc="268437417" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="263" parent="globals/CompPubServiceDelegate" pc="268437433" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="264" parent="globals/CompPubServiceDelegate" pc="268437449" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="265" parent="globals/CompPubServiceDelegate" pc="268437461" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="266" parent="globals/CompPubServiceDelegate" pc="268437467" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="267" parent="globals/CompPubServiceDelegate" pc="268437488" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="268" parent="globals/CompPubServiceDelegate" pc="268437498" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="274" parent="globals/CompPubServiceDelegate" pc="268437541" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="275" parent="globals/CompPubServiceDelegate" pc="268437548" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="276" parent="globals/CompPubServiceDelegate" pc="268437564" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="276" parent="globals/CompPubServiceDelegate" pc="268437571" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="277" parent="globals/CompPubServiceDelegate" pc="268437584" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="19" lineNum="280" parent="globals/CompPubServiceDelegate" pc="268437604" symbol="getTidesDataFromResponse"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="20" lineNum="31" parent="globals/CompPubServiceDelegate" pc="268437607" symbol="onTemporalEvent"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="20" lineNum="33" parent="globals/CompPubServiceDelegate" pc="268437610" symbol="onTemporalEvent"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="20" lineNum="34" parent="globals/CompPubServiceDelegate" pc="268437630" symbol="onTemporalEvent"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="21" lineNum="151" parent="globals/CompPubServiceDelegate" pc="268437661" symbol="shouldFetchTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="21" lineNum="152" parent="globals/CompPubServiceDelegate" pc="268437664" symbol="shouldFetchTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="21" lineNum="153" parent="globals/CompPubServiceDelegate" pc="268437672" symbol="shouldFetchTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="21" lineNum="155" parent="globals/CompPubServiceDelegate" pc="268437691" symbol="shouldFetchTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="21" lineNum="156" parent="globals/CompPubServiceDelegate" pc="268437713" symbol="shouldFetchTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="21" lineNum="157" parent="globals/CompPubServiceDelegate" pc="268437733" symbol="shouldFetchTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="21" lineNum="159" parent="globals/CompPubServiceDelegate" pc="268437738" symbol="shouldFetchTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="22" lineNum="15" parent="globals/CompPubServiceDelegate" pc="268437740" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="22" lineNum="16" parent="globals/CompPubServiceDelegate" pc="268437742" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="22" lineNum="19" parent="globals/CompPubServiceDelegate" pc="268437758" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="22" lineNum="20" parent="globals/CompPubServiceDelegate" pc="268437772" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="72" parent="globals/CompPubServiceDelegate" pc="268437814" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="73" parent="globals/CompPubServiceDelegate" pc="268437817" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="75" parent="globals/CompPubServiceDelegate" pc="268437824" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="76" parent="globals/CompPubServiceDelegate" pc="268437840" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="78" parent="globals/CompPubServiceDelegate" pc="268437847" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="80" parent="globals/CompPubServiceDelegate" pc="268437872" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="81" parent="globals/CompPubServiceDelegate" pc="268437888" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="83" parent="globals/CompPubServiceDelegate" pc="268437901" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="23" lineNum="85" parent="globals/CompPubServiceDelegate" pc="268437918" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="24" lineNum="163" parent="globals/CompPubServiceDelegate" pc="268437921" symbol="decimalHoursSinceDayStart"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="24" lineNum="165" parent="globals/CompPubServiceDelegate" pc="268437923" symbol="decimalHoursSinceDayStart"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="133" parent="globals/CompPubServiceDelegate" pc="268437934" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="134" parent="globals/CompPubServiceDelegate" pc="268437937" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="136" parent="globals/CompPubServiceDelegate" pc="268437946" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="140" parent="globals/CompPubServiceDelegate" pc="268437958" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="141" parent="globals/CompPubServiceDelegate" pc="268437969" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="143" parent="globals/CompPubServiceDelegate" pc="268437997" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="146" parent="globals/CompPubServiceDelegate" pc="268438015" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-service-delegate.mc" id="25" lineNum="147" parent="globals/CompPubServiceDelegate" pc="268438036" symbol="tidesCallback"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/json-https-request.mc" id="27" lineNum="9" parent="globals/BlowbergWebService" pc="268438052" symbol="makeRequest"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/json-https-request.mc" id="27" lineNum="11" parent="globals/BlowbergWebService" pc="268438055" symbol="makeRequest"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/json-https-request.mc" id="27" lineNum="22" parent="globals/BlowbergWebService" pc="268438088" symbol="makeRequest"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="28" lineNum="18" parent="globals/blowberg_widgetGlanceView" pc="268438110" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/bin/gen/006-B3992-00/source/Rez.mcgen" id="29" lineNum="639" parent="globals/GlanceRez" pc="268438122" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="30" lineNum="29" parent="globals/blowberg_widgetGlanceView" pc="268438142" symbol="onLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="30" lineNum="30" parent="globals/blowberg_widgetGlanceView" pc="268438144" symbol="onLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="30" lineNum="31" parent="globals/blowberg_widgetGlanceView" pc="268438158" symbol="onLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="31" lineNum="25" parent="globals/blowberg_widgetGlanceView" pc="268438173" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="31" lineNum="26" parent="globals/blowberg_widgetGlanceView" pc="268438175" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="32" lineNum="34" parent="globals/blowberg_widgetGlanceView" pc="268438188" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="32" lineNum="35" parent="globals/blowberg_widgetGlanceView" pc="268438190" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="32" lineNum="36" parent="globals/blowberg_widgetGlanceView" pc="268438202" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="32" lineNum="37" parent="globals/blowberg_widgetGlanceView" pc="268438210" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" id="32" lineNum="38" parent="globals/blowberg_widgetGlanceView" pc="268438227" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="33" lineNum="85" parent="globals" pc="268438266" symbol="getApp"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetApp.mc" id="33" lineNum="86" parent="globals" pc="268438276" symbol="getApp"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="34" lineNum="17" parent="globals/blowberg_widgetView" pc="268438287" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="34" lineNum="19" parent="globals/blowberg_widgetView" pc="268438298" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="34" lineNum="21" parent="globals/blowberg_widgetView" pc="268438307" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="34" lineNum="22" parent="globals/blowberg_widgetView" pc="268438316" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/bin/gen/006-B3992-00/source/Rez.mcgen" id="35" lineNum="1268" parent="globals/Rez" pc="268438326" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="30" parent="globals/ComplicationsPublisher" pc="268438346" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="31" parent="globals/ComplicationsPublisher" pc="268438349" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="32" parent="globals/ComplicationsPublisher" pc="268438356" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="33" parent="globals/ComplicationsPublisher" pc="268438372" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="34" parent="globals/ComplicationsPublisher" pc="268438379" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="35" parent="globals/ComplicationsPublisher" pc="268438416" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="36" parent="globals/ComplicationsPublisher" pc="268438432" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="38" parent="globals/ComplicationsPublisher" pc="268438445" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="36" lineNum="40" parent="globals/ComplicationsPublisher" pc="268438462" symbol="tidesToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="37" lineNum="20" parent="globals/ComplicationsPublisher" pc="268438465" symbol="publishTideUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="37" lineNum="22" parent="globals/ComplicationsPublisher" pc="268438468" symbol="publishTideUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="37" lineNum="23" parent="globals/ComplicationsPublisher" pc="268438487" symbol="publishTideUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="37" lineNum="24" parent="globals/ComplicationsPublisher" pc="268438493" symbol="publishTideUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="37" lineNum="25" parent="globals/ComplicationsPublisher" pc="268438505" symbol="publishTideUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="37" lineNum="26" parent="globals/ComplicationsPublisher" pc="268438526" symbol="publishTideUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="38" lineNum="10" parent="globals/ComplicationsPublisher" pc="268438558" symbol="publishWindUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="38" lineNum="12" parent="globals/ComplicationsPublisher" pc="268438561" symbol="publishWindUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="38" lineNum="13" parent="globals/ComplicationsPublisher" pc="268438580" symbol="publishWindUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="38" lineNum="14" parent="globals/ComplicationsPublisher" pc="268438586" symbol="publishWindUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="38" lineNum="15" parent="globals/ComplicationsPublisher" pc="268438598" symbol="publishWindUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="38" lineNum="16" parent="globals/ComplicationsPublisher" pc="268438619" symbol="publishWindUpdates"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="43" parent="globals/ComplicationsPublisher" pc="268438650" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="44" parent="globals/ComplicationsPublisher" pc="268438653" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="46" parent="globals/ComplicationsPublisher" pc="268438660" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="47" parent="globals/ComplicationsPublisher" pc="268438676" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="49" parent="globals/ComplicationsPublisher" pc="268438683" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="51" parent="globals/ComplicationsPublisher" pc="268438708" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="52" parent="globals/ComplicationsPublisher" pc="268438724" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="54" parent="globals/ComplicationsPublisher" pc="268438737" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-complications-publisher.mc" id="39" lineNum="56" parent="globals/ComplicationsPublisher" pc="268438754" symbol="windDataToString"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="42" lineNum="30" parent="globals/blowberg_widgetView" pc="268438757" symbol="onLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="42" lineNum="31" parent="globals/blowberg_widgetView" pc="268438759" symbol="onLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="94" parent="globals/blowberg_widgetView" pc="268438793" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="96" parent="globals/blowberg_widgetView" pc="268438796" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="97" parent="globals/blowberg_widgetView" pc="268438821" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="101" parent="globals/blowberg_widgetView" pc="268438825" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="102" parent="globals/blowberg_widgetView" pc="268438832" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="103" parent="globals/blowberg_widgetView" pc="268438836" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="104" parent="globals/blowberg_widgetView" pc="268438840" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="105" parent="globals/blowberg_widgetView" pc="268438844" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="106" parent="globals/blowberg_widgetView" pc="268438848" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="108" parent="globals/blowberg_widgetView" pc="268438852" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="109" parent="globals/blowberg_widgetView" pc="268438861" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="110" parent="globals/blowberg_widgetView" pc="268438870" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="113" parent="globals/blowberg_widgetView" pc="268438874" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="114" parent="globals/blowberg_widgetView" pc="268438886" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="117" parent="globals/blowberg_widgetView" pc="268438907" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="118" parent="globals/blowberg_widgetView" pc="268438916" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="119" parent="globals/blowberg_widgetView" pc="268438923" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="120" parent="globals/blowberg_widgetView" pc="268438943" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="121" parent="globals/blowberg_widgetView" pc="268438959" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="122" parent="globals/blowberg_widgetView" pc="268438990" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="123" parent="globals/blowberg_widgetView" pc="268438997" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="123" parent="globals/blowberg_widgetView" pc="268439004" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="124" parent="globals/blowberg_widgetView" pc="268439013" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="125" parent="globals/blowberg_widgetView" pc="268439021" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="126" parent="globals/blowberg_widgetView" pc="268439025" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="130" parent="globals/blowberg_widgetView" pc="268439048" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="131" parent="globals/blowberg_widgetView" pc="268439076" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="134" parent="globals/blowberg_widgetView" pc="268439089" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="135" parent="globals/blowberg_widgetView" pc="268439099" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="136" parent="globals/blowberg_widgetView" pc="268439106" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="137" parent="globals/blowberg_widgetView" pc="268439113" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="140" parent="globals/blowberg_widgetView" pc="268439120" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="141" parent="globals/blowberg_widgetView" pc="268439135" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="142" parent="globals/blowberg_widgetView" pc="268439150" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="143" parent="globals/blowberg_widgetView" pc="268439171" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="144" parent="globals/blowberg_widgetView" pc="268439187" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="144" parent="globals/blowberg_widgetView" pc="268439195" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="145" parent="globals/blowberg_widgetView" pc="268439202" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="145" parent="globals/blowberg_widgetView" pc="268439210" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="149" parent="globals/blowberg_widgetView" pc="268439227" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="151" parent="globals/blowberg_widgetView" pc="268439243" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="154" parent="globals/blowberg_widgetView" pc="268439254" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="157" parent="globals/blowberg_widgetView" pc="268439276" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="158" parent="globals/blowberg_widgetView" pc="268439285" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="160" parent="globals/blowberg_widgetView" pc="268439295" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="161" parent="globals/blowberg_widgetView" pc="268439327" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="162" parent="globals/blowberg_widgetView" pc="268439349" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="164" parent="globals/blowberg_widgetView" pc="268439374" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="165" parent="globals/blowberg_widgetView" pc="268439393" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="166" parent="globals/blowberg_widgetView" pc="268439416" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="167" parent="globals/blowberg_widgetView" pc="268439459" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="168" parent="globals/blowberg_widgetView" pc="268439469" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="169" parent="globals/blowberg_widgetView" pc="268439482" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="175" parent="globals/blowberg_widgetView" pc="268439501" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="176" parent="globals/blowberg_widgetView" pc="268439504" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="177" parent="globals/blowberg_widgetView" pc="268439524" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="179" parent="globals/blowberg_widgetView" pc="268439558" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="180" parent="globals/blowberg_widgetView" pc="268439589" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="183" parent="globals/blowberg_widgetView" pc="268439617" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="184" parent="globals/blowberg_widgetView" pc="268439620" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="185" parent="globals/blowberg_widgetView" pc="268439628" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="187" parent="globals/blowberg_widgetView" pc="268439644" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="188" parent="globals/blowberg_widgetView" pc="268439651" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="189" parent="globals/blowberg_widgetView" pc="268439659" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="193" parent="globals/blowberg_widgetView" pc="268439666" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="196" parent="globals/blowberg_widgetView" pc="268439673" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="197" parent="globals/blowberg_widgetView" pc="268439689" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="199" parent="globals/blowberg_widgetView" pc="268439708" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="203" parent="globals/blowberg_widgetView" pc="268439715" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="206" parent="globals/blowberg_widgetView" pc="268439725" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="207" parent="globals/blowberg_widgetView" pc="268439732" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="208" parent="globals/blowberg_widgetView" pc="268439740" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="210" parent="globals/blowberg_widgetView" pc="268439760" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="214" parent="globals/blowberg_widgetView" pc="268439776" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="221" parent="globals/blowberg_widgetView" pc="268439807" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="222" parent="globals/blowberg_widgetView" pc="268439824" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="223" parent="globals/blowberg_widgetView" pc="268439844" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="224" parent="globals/blowberg_widgetView" pc="268439854" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="226" parent="globals/blowberg_widgetView" pc="268439873" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="227" parent="globals/blowberg_widgetView" pc="268439876" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="228" parent="globals/blowberg_widgetView" pc="268439884" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="230" parent="globals/blowberg_widgetView" pc="268439906" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="231" parent="globals/blowberg_widgetView" pc="268439913" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="232" parent="globals/blowberg_widgetView" pc="268439921" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="234" parent="globals/blowberg_widgetView" pc="268439928" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="240" parent="globals/blowberg_widgetView" pc="268439948" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="43" lineNum="241" parent="globals/blowberg_widgetView" pc="268439955" symbol="drawTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="44" lineNum="71" parent="globals/blowberg_widgetView" pc="268439973" symbol="getWindReadings"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="44" lineNum="72" parent="globals/blowberg_widgetView" pc="268439976" symbol="getWindReadings"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="44" lineNum="73" parent="globals/blowberg_widgetView" pc="268439995" symbol="getWindReadings"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="44" lineNum="74" parent="globals/blowberg_widgetView" pc="268440001" symbol="getWindReadings"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="44" lineNum="77" parent="globals/blowberg_widgetView" pc="268440007" symbol="getWindReadings"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="44" lineNum="78" parent="globals/blowberg_widgetView" pc="268440023" symbol="getWindReadings"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="44" lineNum="80" parent="globals/blowberg_widgetView" pc="268440029" symbol="getWindReadings"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="45" lineNum="245" parent="globals/blowberg_widgetView" pc="268440032" symbol="interpCos"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="45" lineNum="246" parent="globals/blowberg_widgetView" pc="268440035" symbol="interpCos"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="45" lineNum="247" parent="globals/blowberg_widgetView" pc="268440063" symbol="interpCos"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="251" parent="globals/blowberg_widgetView" pc="268440078" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="253" parent="globals/blowberg_widgetView" pc="268440081" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="280" parent="globals/blowberg_widgetView" pc="268440088" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="283" parent="globals/blowberg_widgetView" pc="268440092" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="288" parent="globals/blowberg_widgetView" pc="268440107" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="290" parent="globals/blowberg_widgetView" pc="268440123" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="291" parent="globals/blowberg_widgetView" pc="268440130" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="292" parent="globals/blowberg_widgetView" pc="268440140" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="294" parent="globals/blowberg_widgetView" pc="268440150" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="295" parent="globals/blowberg_widgetView" pc="268440165" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="296" parent="globals/blowberg_widgetView" pc="268440177" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="297" parent="globals/blowberg_widgetView" pc="268440181" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="302" parent="globals/blowberg_widgetView" pc="268440185" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="303" parent="globals/blowberg_widgetView" pc="268440201" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="312" parent="globals/blowberg_widgetView" pc="268440227" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="46" lineNum="313" parent="globals/blowberg_widgetView" pc="268440243" symbol="drawWind"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="47" lineNum="83" parent="globals/blowberg_widgetView" pc="268440283" symbol="getTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="47" lineNum="84" parent="globals/blowberg_widgetView" pc="268440286" symbol="getTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="47" lineNum="85" parent="globals/blowberg_widgetView" pc="268440305" symbol="getTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="47" lineNum="86" parent="globals/blowberg_widgetView" pc="268440311" symbol="getTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="47" lineNum="88" parent="globals/blowberg_widgetView" pc="268440317" symbol="getTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="47" lineNum="89" parent="globals/blowberg_widgetView" pc="268440333" symbol="getTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="47" lineNum="91" parent="globals/blowberg_widgetView" pc="268440339" symbol="getTides"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="48" lineNum="24" parent="globals/blowberg_widgetView" pc="268440342" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="48" lineNum="25" parent="globals/blowberg_widgetView" pc="268440344" symbol="initialize"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="44" parent="globals/blowberg_widgetView" pc="268440357" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="46" parent="globals/blowberg_widgetView" pc="268440360" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="47" parent="globals/blowberg_widgetView" pc="268440372" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="48" parent="globals/blowberg_widgetView" pc="268440381" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="49" parent="globals/blowberg_widgetView" pc="268440401" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="52" parent="globals/blowberg_widgetView" pc="268440412" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="53" parent="globals/blowberg_widgetView" pc="268440438" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="56" parent="globals/blowberg_widgetView" pc="268440446" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="57" parent="globals/blowberg_widgetView" pc="268440459" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="60" parent="globals/blowberg_widgetView" pc="268440472" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView.mc" id="50" lineNum="61" parent="globals/blowberg_widgetView" pc="268440483" symbol="onUpdate"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/bin/gen/006-B3992-00/source/Rez.mcgen" id="51" lineNum="1292" parent="globals/Rez/Layouts" pc="268440495" symbol="MainLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/bin/gen/006-B3992-00/source/Rez.mcgen" id="51" lineNum="1293" parent="globals/Rez/Layouts" pc="268440506" symbol="MainLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/bin/gen/006-B3992-00/source/Rez.mcgen" id="51" lineNum="1294" parent="globals/Rez/Layouts" pc="268440593" symbol="MainLayout"/>
+        <entry filename="/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/bin/gen/006-B3992-00/source/Rez.mcgen" id="51" lineNum="1296" parent="globals/Rez/Layouts" pc="268440643" symbol="MainLayout"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="47" method="true" symbol="getWindReadings"/>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="14" object="true" symbol="blowberg_widgetApp"/>
+        <entry id="26" method="true" symbol="parseTimeToDecimal"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="54" method="true" symbol="MainLayout"/>
+        <entry field="true" id="37" symbol="windShortComp"/>
+        <entry field="true" id="35" symbol="tidesShortComp"/>
+        <entry id="22" method="true" symbol="getTodayString"/>
+        <entry id="25" method="true" symbol="pad2"/>
+        <entry id="3" module="true" symbol="globals/BackgroundRez/Strings"/>
+        <entry id="12" object="true" symbol="CompPubServiceDelegate"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry field="true" id="64" symbol="OswaldBold96"/>
+        <entry field="true" id="52" symbol="iconComp"/>
+        <entry field="true" id="67" symbol="OswaldRegular48"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="66" symbol="OswaldRegular32"/>
+        <entry field="true" id="63" symbol="OswaldBold65"/>
+        <entry field="true" id="34" symbol="tidesLongComp"/>
+        <entry field="true" id="65" symbol="OswaldRegular20"/>
+        <entry field="true" id="62" symbol="OswaldBold32"/>
+        <entry id="8391451" module="true" object="true" symbol="BackgroundRez"/>
+        <entry field="true" id="68" symbol="AppName"/>
+        <entry field="true" id="31" symbol="tidesUrl"/>
+        <entry id="10" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="41" method="true" symbol="publishWindUpdates"/>
+        <entry id="8389594" symbol="headers"/>
+        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry id="8389345" symbol="rezId"/>
+        <entry field="true" id="8388947" method="true" symbol="value"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="6" module="true" symbol="globals/Rez"/>
+        <entry id="8390148" method="true" symbol="onTemporalEvent"/>
+        <entry field="true" id="53" symbol="id_monkey"/>
+        <entry id="21" method="true" symbol="getTidesDataFromResponse"/>
+        <entry id="32" method="true" symbol="windDataToString"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="18" method="true" symbol="phoneMessageCallback"/>
+        <entry field="true" id="8389067" symbol="height"/>
+        <entry id="8390169" method="true" symbol="getServiceDelegate"/>
+        <entry id="46" method="true" symbol="getTides"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="9" module="true" symbol="globals/Rez/Layouts"/>
+        <entry field="true" id="8389066" symbol="width"/>
+        <entry id="2" module="true" symbol="globals/BackgroundRez"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry id="4" module="true" symbol="globals/GlanceRez"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="33" method="true" symbol="makeRequest"/>
+        <entry field="true" id="24" symbol="macwindUrl"/>
+        <entry id="29" method="true" symbol="tidesCallback"/>
+        <entry field="true" id="17" symbol="hasComp"/>
+        <entry field="true" id="55" symbol="MontserratFont"/>
+        <entry id="8391459" module="true" object="true" symbol="GlanceRez"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry id="7" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="8390170" method="true" symbol="onBackgroundData"/>
+        <entry id="40" method="true" symbol="publishTideUpdates"/>
+        <entry field="true" id="59" symbol="MontserratFont32"/>
+        <entry field="true" id="58" symbol="MontserratFont22"/>
+        <entry field="true" id="57" symbol="MontserratFont16"/>
+        <entry field="true" id="56" symbol="MontserratFont12"/>
+        <entry id="8389844" symbol="responseType"/>
+        <entry field="true" id="43" symbol="_windData"/>
+        <entry id="48" method="true" symbol="interpCos"/>
+        <entry id="44" method="true" symbol="drawTides"/>
+        <entry id="8388786" method="true" symbol="method"/>
+        <entry id="11" object="true" symbol="BlowbergWebService"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="20" method="true" symbol="floatToString6"/>
+        <entry id="27" method="true" symbol="shouldFetchTides"/>
+        <entry id="28" method="true" symbol="splitString"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="49" symbol="windData"/>
+        <entry id="45" method="true" symbol="drawWind"/>
+        <entry field="true" id="51" symbol="LauncherIcon"/>
+        <entry id="30" method="true" symbol="tidesToString"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry field="true" id="61" symbol="OswaldBold140"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="60" symbol="OswaldBold120"/>
+        <entry id="8391962" module="true" symbol="Complications"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry id="15" object="true" symbol="blowberg_widgetGlanceView"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry id="19" method="true" symbol="decimalHoursSinceDayStart"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="13" object="true" symbol="ComplicationsPublisher"/>
+        <entry field="true" id="39" symbol="fontTitle"/>
+        <entry field="true" id="42" symbol="_tides"/>
+        <entry id="50" module="true" symbol="Layouts"/>
+        <entry id="5" module="true" symbol="globals/GlanceRez/Strings"/>
+        <entry id="8" module="true" symbol="globals/Rez/Fonts"/>
+        <entry id="8391457" method="true" symbol="getGlanceView"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry field="true" id="36" symbol="windLongComp"/>
+        <entry field="true" id="38" symbol="fontData"/>
+        <entry id="23" method="true" symbol="macwindResponseCallback"/>
+        <entry id="16" object="true" symbol="blowberg_widgetView"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435865" name="msg" stackId="1" startPc="268435628"/>
+        <entry endPc="268435864" name="data" stackId="2" startPc="268435631"/>
+        <entry endPc="268435772" name="windData" stackId="3" startPc="268435704"/>
+        <entry endPc="268435772" name="complicationsPublisher" stackId="4" startPc="268435704"/>
+        <entry endPc="268435861" name="tideData" stackId="5" startPc="268435793"/>
+        <entry endPc="268435861" name="complicationsPublisher" stackId="6" startPc="268435793"/>
+        <entry arg="true" endPc="268436164" name="responseCode" stackId="1" startPc="268435869"/>
+        <entry arg="true" endPc="268436164" name="data" stackId="2" startPc="268435869"/>
+        <entry endPc="268436124" name="string" stackId="3" startPc="268435881"/>
+        <entry endPc="268436124" name="top3" stackId="4" startPc="268435881"/>
+        <entry endPc="268436017" name="i" stackId="5" startPc="268435932"/>
+        <entry endPc="268436007" name="item" stackId="6" startPc="268435932"/>
+        <entry endPc="268436007" name="avg" stackId="7" startPc="268435932"/>
+        <entry endPc="268436007" name="dir" stackId="8" startPc="268435932"/>
+        <entry endPc="268436106" name="webService" stackId="9" startPc="268436057"/>
+        <entry arg="true" endPc="268436195" name="n" stackId="1" startPc="268436165"/>
+        <entry arg="true" endPc="268436449" name="f" stackId="1" startPc="268436196"/>
+        <entry endPc="268436449" name="n" stackId="2" startPc="268436199"/>
+        <entry endPc="268436449" name="s" stackId="3" startPc="268436199"/>
+        <entry endPc="268436449" name="hasDot" stackId="4" startPc="268436199"/>
+        <entry endPc="268436302" name="i" stackId="5" startPc="268436255"/>
+        <entry endPc="268436449" name="dotIndex" stackId="6" startPc="268436199"/>
+        <entry endPc="268436390" name="i" stackId="7" startPc="268436342"/>
+        <entry endPc="268436449" name="decimals" stackId="8" startPc="268436199"/>
+        <entry arg="true" endPc="268436567" name="s" stackId="1" startPc="268436450"/>
+        <entry arg="true" endPc="268436567" name="delimiter" stackId="2" startPc="268436450"/>
+        <entry endPc="268436567" name="result" stackId="3" startPc="268436453"/>
+        <entry endPc="268436567" name="segment" stackId="4" startPc="268436453"/>
+        <entry endPc="268436567" name="chars" stackId="5" startPc="268436453"/>
+        <entry endPc="268436567" name="delimChar" stackId="6" startPc="268436453"/>
+        <entry endPc="268436552" name="i" stackId="7" startPc="268436500"/>
+        <entry arg="true" endPc="268436686" name="tides" stackId="1" startPc="268436568"/>
+        <entry endPc="268436686" name="result" stackId="2" startPc="268436571"/>
+        <entry endPc="268436683" name="i" stackId="3" startPc="268436594"/>
+        <entry endPc="268436673" name="tide" stackId="4" startPc="268436594"/>
+        <entry endPc="268436673" name="itemStr" stackId="5" startPc="268436594"/>
+        <entry arg="true" endPc="268436908" name="timeStr" stackId="1" startPc="268436687"/>
+        <entry endPc="268436908" name="colon" stackId="2" startPc="268436690"/>
+        <entry endPc="268436908" name="hourStr" stackId="3" startPc="268436690"/>
+        <entry endPc="268436908" name="hour" stackId="4" startPc="268436690"/>
+        <entry endPc="268436908" name="minStr" stackId="5" startPc="268436690"/>
+        <entry endPc="268436908" name="min" stackId="6" startPc="268436690"/>
+        <entry endPc="268436908" name="isPM" stackId="7" startPc="268436690"/>
+        <entry endPc="268436908" name="isAM" stackId="8" startPc="268436690"/>
+        <entry endPc="268436989" name="now" stackId="1" startPc="268436912"/>
+        <entry endPc="268436989" name="info" stackId="2" startPc="268436912"/>
+        <entry arg="true" endPc="268437606" name="data" stackId="1" startPc="268436990"/>
+        <entry endPc="268437606" name="loc" stackId="2" startPc="268436993"/>
+        <entry endPc="268437606" name="days" stackId="3" startPc="268436993"/>
+        <entry endPc="268437606" name="parts" stackId="4" startPc="268436993"/>
+        <entry endPc="268437606" name="now" stackId="5" startPc="268436993"/>
+        <entry endPc="268437606" name="time" stackId="6" startPc="268436993"/>
+        <entry endPc="268437606" name="todayStr" stackId="7" startPc="268436993"/>
+        <entry endPc="268437606" name="todayIndex" stackId="8" startPc="268436993"/>
+        <entry endPc="268437161" name="i" stackId="9" startPc="268437118"/>
+        <entry endPc="268437299" name="yesterdayTides" stackId="10" startPc="268437186"/>
+        <entry endPc="268437296" name="lastYesterday" stackId="11" startPc="268437214"/>
+        <entry endPc="268437296" name="x" stackId="12" startPc="268437214"/>
+        <entry endPc="268437296" name="y" stackId="13" startPc="268437214"/>
+        <entry endPc="268437606" name="todayTides" stackId="14" startPc="268436993"/>
+        <entry endPc="268437416" name="i" stackId="15" startPc="268437332"/>
+        <entry endPc="268437406" name="t" stackId="16" startPc="268437332"/>
+        <entry endPc="268437406" name="x" stackId="17" startPc="268437332"/>
+        <entry endPc="268437406" name="y" stackId="18" startPc="268437332"/>
+        <entry endPc="268437537" name="tomorrowTides" stackId="19" startPc="268437433"/>
+        <entry endPc="268437534" name="firstTomorrow" stackId="20" startPc="268437461"/>
+        <entry endPc="268437534" name="x" stackId="21" startPc="268437461"/>
+        <entry endPc="268437534" name="y" stackId="22" startPc="268437461"/>
+        <entry endPc="268437606" name="result" stackId="23" startPc="268436993"/>
+        <entry endPc="268437603" name="i" stackId="24" startPc="268437564"/>
+        <entry endPc="268437659" name="webService" stackId="1" startPc="268437610"/>
+        <entry endPc="268437739" name="today" stackId="1" startPc="268437664"/>
+        <entry endPc="268437739" name="lastFetch" stackId="2" startPc="268437664"/>
+        <entry arg="true" endPc="268437920" name="windData" stackId="1" startPc="268437814"/>
+        <entry endPc="268437920" name="result" stackId="2" startPc="268437817"/>
+        <entry endPc="268437917" name="i" stackId="3" startPc="268437840"/>
+        <entry endPc="268437907" name="windReading" stackId="4" startPc="268437840"/>
+        <entry endPc="268437907" name="itemStr" stackId="5" startPc="268437840"/>
+        <entry arg="true" endPc="268437933" name="dayStr" stackId="1" startPc="268437921"/>
+        <entry arg="true" endPc="268437933" name="timeStr" stackId="2" startPc="268437921"/>
+        <entry arg="true" endPc="268438051" name="responseCode" stackId="1" startPc="268437934"/>
+        <entry arg="true" endPc="268438051" name="data" stackId="2" startPc="268437934"/>
+        <entry endPc="268438011" name="tidesString" stackId="3" startPc="268437946"/>
+        <entry arg="true" endPc="268438109" name="url" stackId="1" startPc="268438052"/>
+        <entry arg="true" endPc="268438109" name="parameters" stackId="2" startPc="268438052"/>
+        <entry arg="true" endPc="268438109" name="callback" stackId="3" startPc="268438052"/>
+        <entry endPc="268438108" name="options" stackId="4" startPc="268438055"/>
+        <entry arg="true" endPc="268438172" name="dc" stackId="1" startPc="268438142"/>
+        <entry arg="true" endPc="268438265" name="dc" stackId="1" startPc="268438188"/>
+        <entry arg="true" endPc="268438464" name="tides" stackId="1" startPc="268438346"/>
+        <entry endPc="268438464" name="result" stackId="2" startPc="268438349"/>
+        <entry endPc="268438461" name="i" stackId="3" startPc="268438372"/>
+        <entry endPc="268438451" name="tide" stackId="4" startPc="268438372"/>
+        <entry endPc="268438451" name="itemStr" stackId="5" startPc="268438372"/>
+        <entry endPc="268438556" name="tideData" stackId="1" startPc="268438468"/>
+        <entry endPc="268438553" name="tideDataString" stackId="2" startPc="268438493"/>
+        <entry endPc="268438648" name="windData" stackId="1" startPc="268438561"/>
+        <entry endPc="268438645" name="windDataString" stackId="2" startPc="268438586"/>
+        <entry arg="true" endPc="268438756" name="windData" stackId="1" startPc="268438650"/>
+        <entry endPc="268438756" name="result" stackId="2" startPc="268438653"/>
+        <entry endPc="268438753" name="i" stackId="3" startPc="268438676"/>
+        <entry endPc="268438743" name="windReading" stackId="4" startPc="268438676"/>
+        <entry endPc="268438743" name="itemStr" stackId="5" startPc="268438676"/>
+        <entry arg="true" endPc="268438792" name="dc" stackId="1" startPc="268438757"/>
+        <entry arg="true" endPc="268439972" name="dc" stackId="1" startPc="268438793"/>
+        <entry endPc="268439971" name="WINDOW_HOURS" stackId="2" startPc="268438796"/>
+        <entry endPc="268439971" name="BAR_AREA_H" stackId="3" startPc="268438796"/>
+        <entry endPc="268439971" name="BAR_WIDTH" stackId="4" startPc="268438796"/>
+        <entry endPc="268439971" name="GAP_WIDTH" stackId="5" startPc="268438796"/>
+        <entry endPc="268439971" name="POINT_SIZE" stackId="6" startPc="268438796"/>
+        <entry endPc="268439971" name="MIN_BAR_HEIGHT" stackId="7" startPc="268438796"/>
+        <entry endPc="268439971" name="screenW" stackId="8" startPc="268438796"/>
+        <entry endPc="268439971" name="screenH" stackId="9" startPc="268438796"/>
+        <entry endPc="268439971" name="bottomY" stackId="10" startPc="268438796"/>
+        <entry endPc="268439971" name="now" stackId="11" startPc="268438796"/>
+        <entry endPc="268439971" name="clockHour" stackId="12" startPc="268438796"/>
+        <entry endPc="268439971" name="closest" stackId="13" startPc="268438796"/>
+        <entry endPc="268439971" name="minDiff" stackId="14" startPc="268438796"/>
+        <entry endPc="268439047" name="i" stackId="15" startPc="268438943"/>
+        <entry endPc="268439037" name="time" stackId="16" startPc="268438943"/>
+        <entry endPc="268439037" name="tideHourOfDay" stackId="17" startPc="268438943"/>
+        <entry endPc="268439037" name="diff" stackId="18" startPc="268438943"/>
+        <entry endPc="268439971" name="baseDay" stackId="19" startPc="268438796"/>
+        <entry endPc="268439971" name="currentHour" stackId="20" startPc="268438796"/>
+        <entry endPc="268439971" name="halfWindow" stackId="21" startPc="268438796"/>
+        <entry endPc="268439971" name="windowStart" stackId="22" startPc="268438796"/>
+        <entry endPc="268439971" name="windowEnd" stackId="23" startPc="268438796"/>
+        <entry endPc="268439971" name="duration" stackId="24" startPc="268438796"/>
+        <entry endPc="268439971" name="minH" stackId="25" startPc="268438796"/>
+        <entry endPc="268439971" name="maxH" stackId="26" startPc="268438796"/>
+        <entry endPc="268439226" name="i" stackId="27" startPc="268439171"/>
+        <entry endPc="268439216" name="h" stackId="28" startPc="268439171"/>
+        <entry endPc="268439806" name="x" stackId="29" startPc="268439254"/>
+        <entry endPc="268439796" name="t" stackId="30" startPc="268439254"/>
+        <entry endPc="268439796" name="prev" stackId="31" startPc="268439254"/>
+        <entry endPc="268439796" name="next" stackId="32" startPc="268439254"/>
+        <entry endPc="268439497" name="i" stackId="33" startPc="268439416"/>
+        <entry endPc="268439796" name="factor" stackId="34" startPc="268439254"/>
+        <entry endPc="268439796" name="cosFactor" stackId="35" startPc="268439254"/>
+        <entry endPc="268439796" name="height" stackId="36" startPc="268439254"/>
+        <entry endPc="268439796" name="norm" stackId="37" startPc="268439254"/>
+        <entry endPc="268439796" name="barH" stackId="38" startPc="268439254"/>
+        <entry endPc="268439796" name="y" stackId="39" startPc="268439254"/>
+        <entry endPc="268439796" name="centerX" stackId="40" startPc="268439254"/>
+        <entry endPc="268439796" name="nowBarIndex" stackId="41" startPc="268439254"/>
+        <entry endPc="268439796" name="currentBarIndex" stackId="42" startPc="268439254"/>
+        <entry endPc="268439947" name="i" stackId="43" startPc="268439844"/>
+        <entry endPc="268439937" name="t" stackId="44" startPc="268439844"/>
+        <entry endPc="268439937" name="x" stackId="45" startPc="268439844"/>
+        <entry endPc="268439937" name="norm" stackId="46" startPc="268439844"/>
+        <entry endPc="268439937" name="barH" stackId="47" startPc="268439844"/>
+        <entry endPc="268439937" name="y" stackId="48" startPc="268439844"/>
+        <entry endPc="268439971" name="centerX" stackId="49" startPc="268438796"/>
+        <entry endPc="268440031" name="storedData" stackId="1" startPc="268439976"/>
+        <entry arg="true" endPc="268440077" name="a" stackId="1" startPc="268440032"/>
+        <entry arg="true" endPc="268440077" name="b" stackId="2" startPc="268440032"/>
+        <entry arg="true" endPc="268440077" name="t" stackId="3" startPc="268440032"/>
+        <entry endPc="268440077" name="mu" stackId="4" startPc="268440035"/>
+        <entry arg="true" endPc="268440282" name="dc" stackId="1" startPc="268440078"/>
+        <entry endPc="268440281" name="windReadings" stackId="2" startPc="268440081"/>
+        <entry endPc="268440281" name="i" stackId="3" startPc="268440123"/>
+        <entry endPc="268440271" name="reading" stackId="4" startPc="268440123"/>
+        <entry endPc="268440271" name="avg" stackId="5" startPc="268440123"/>
+        <entry endPc="268440271" name="dir" stackId="6" startPc="268440123"/>
+        <entry endPc="268440271" name="textX" stackId="7" startPc="268440123"/>
+        <entry endPc="268440271" name="textY" stackId="8" startPc="268440123"/>
+        <entry endPc="268440271" name="lineHeight" stackId="9" startPc="268440123"/>
+        <entry endPc="268440271" name="dirOffset" stackId="10" startPc="268440123"/>
+        <entry endPc="268440341" name="storedData" stackId="1" startPc="268440286"/>
+        <entry arg="true" endPc="268440494" name="dc" stackId="1" startPc="268440357"/>
+        <entry endPc="268440493" name="app" stackId="2" startPc="268440360"/>
+        <entry endPc="268440408" name="complicationsPublisher" stackId="3" startPc="268440381"/>
+        <entry arg="true" endPc="268440652" name="dc" stackId="1" startPc="268440495"/>
+        <entry endPc="268440652" name="rez_cmp_local_bitmap_id_monkey" stackId="2" startPc="268440506"/>
+    </localVars>
+    <deviceInfo deviceVersion="5c7ae9cf907f88c116a91dc4ffd75be9b5b7d2e9" partNumber="006-B3992-00"/>
+    <annotations>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="onStop"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="onStop"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="tidesUrl"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="MontserratFont"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="shouldFetchTides"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="splitString"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="iconComp"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldBold120"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="macwindResponseCallback"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="parseTimeToDecimal"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldRegular48"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="hasComp"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="hasComp"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetGlanceView" module="globals" symbol="fontTitle"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="LAST_TIDES_FETCH_KEY"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="windDataToString"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="getGlanceView"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="getGlanceView"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="macwindUrl"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="tidesCallback"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="getTidesDataFromResponse"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="windLongComp"/>
+        <annotationEntry annotation="glance" class="Strings" module="globals/GlanceRez" symbol="windLongComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/GlanceRez" symbol="windLongComp"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetGlanceView" module="globals" symbol="onUpdate"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="tidesLongComp"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="phoneMessageCallback"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="phoneMessageCallback"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldRegular32"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="windShortComp"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldBold96"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="MontserratFont16"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="getInitialView"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="getInitialView"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="MontserratFont12"/>
+        <annotationEntry annotation="background" class="Strings" module="globals/BackgroundRez" symbol="tidesShortComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/BackgroundRez" symbol="tidesShortComp"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="id_monkey"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="tidesToString"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="getTodayString"/>
+        <annotationEntry annotation="background" class="BlowbergWebService" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldBold140"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="floatToString6"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetGlanceView" module="globals" symbol="width"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="background" class="BlowbergWebService" module="globals" symbol="makeRequest"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="tidesShortComp"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="decimalHoursSinceDayStart"/>
+        <annotationEntry annotation="background" class="Strings" module="globals/BackgroundRez" symbol="windShortComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/BackgroundRez" symbol="windShortComp"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="MontserratFont22"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetGlanceView" module="globals" symbol="onLayout"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldRegular20"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetGlanceView" module="globals" symbol="height"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="getServiceDelegate"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="getServiceDelegate"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldBold65"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="pad2"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="onStart"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="onStart"/>
+        <annotationEntry annotation="background" class="Strings" module="globals/BackgroundRez" symbol="tidesLongComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/BackgroundRez" symbol="tidesLongComp"/>
+        <annotationEntry annotation="glance" class="Strings" module="globals/GlanceRez" symbol="windShortComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/GlanceRez" symbol="windShortComp"/>
+        <annotationEntry annotation="background" class="CompPubServiceDelegate" module="globals" symbol="onTemporalEvent"/>
+        <annotationEntry annotation="glance" class="Strings" module="globals/GlanceRez" symbol="tidesShortComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/GlanceRez" symbol="tidesShortComp"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="onBackgroundData"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="onBackgroundData"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetGlanceView" module="globals" symbol="fontData"/>
+        <annotationEntry annotation="background" class="blowberg_widgetApp" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetApp" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="MontserratFont32"/>
+        <annotationEntry annotation="glance" class="blowberg_widgetGlanceView" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="background" class="Strings" module="globals/BackgroundRez" symbol="windLongComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/BackgroundRez" symbol="windLongComp"/>
+        <annotationEntry annotation="glance" class="Strings" module="globals/GlanceRez" symbol="tidesLongComp"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/GlanceRez" symbol="tidesLongComp"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="OswaldBold32"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="103" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/blowberg_widgetApp" offset="224" parentId="globals" symbolId="blowberg_widgetApp" type="class"/>
+        <dataEntry label="globals/CompPubServiceDelegate" offset="340" parentId="globals" symbolId="CompPubServiceDelegate" type="class"/>
+        <dataEntry label="globals/BackgroundRez" offset="519" parentId="globals" symbolId="BackgroundRez" type="module"/>
+        <dataEntry label="globals/BlowbergWebService" offset="554" parentId="globals" symbolId="BlowbergWebService" type="class"/>
+        <dataEntry label="globals/BackgroundRez/Strings" offset="607" parentId="BackgroundRez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/blowberg_widgetGlanceView" offset="1147" parentId="globals" symbolId="blowberg_widgetGlanceView" type="class"/>
+        <dataEntry label="globals/GlanceRez" offset="1245" parentId="globals" symbolId="GlanceRez" type="module"/>
+        <dataEntry label="globals/GlanceRez/Strings" offset="1280" parentId="GlanceRez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/ComplicationsPublisher" offset="1354" parentId="globals" symbolId="ComplicationsPublisher" type="class"/>
+        <dataEntry label="globals/blowberg_widgetView" offset="1443" parentId="globals" symbolId="blowberg_widgetView" type="class"/>
+        <dataEntry label="globals/Rez" offset="1595" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1657" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="1710" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="1745" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1888" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="blowberg_widgetApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435483" name="&lt;init&gt;" parent="CompPubServiceDelegate" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435503" name="&lt;init&gt;" parent="BackgroundRez" startPc="268435484">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="BlowbergWebService">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435506" name="onStart" parent="blowberg_widgetApp" startPc="268435504">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435534" name="getServiceDelegate" parent="blowberg_widgetApp" startPc="268435507">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435562" name="getInitialView" parent="blowberg_widgetApp" startPc="268435535">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435596" name="initialize" parent="blowberg_widgetApp" startPc="268435563">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435599" name="onBackgroundData" parent="blowberg_widgetApp" startPc="268435597">
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435627" name="getGlanceView" parent="blowberg_widgetApp" startPc="268435600">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435865" name="phoneMessageCallback" parent="blowberg_widgetApp" startPc="268435628">
+            <param id="msg"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435868" name="onStop" parent="blowberg_widgetApp" startPc="268435866">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436164" name="macwindResponseCallback" parent="CompPubServiceDelegate" startPc="268435869">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436195" name="pad2" parent="CompPubServiceDelegate" startPc="268436165">
+            <param id="n"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436449" name="floatToString6" parent="CompPubServiceDelegate" startPc="268436196">
+            <param id="f"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436567" name="splitString" parent="CompPubServiceDelegate" startPc="268436450">
+            <param id="s"/>
+            <param id="delimiter"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436686" name="tidesToString" parent="CompPubServiceDelegate" startPc="268436568">
+            <param id="tides"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436908" name="parseTimeToDecimal" parent="CompPubServiceDelegate" startPc="268436687">
+            <param id="timeStr"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436989" name="getTodayString" parent="CompPubServiceDelegate" startPc="268436909">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437606" name="getTidesDataFromResponse" parent="CompPubServiceDelegate" startPc="268436990">
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437660" name="onTemporalEvent" parent="CompPubServiceDelegate" startPc="268437607">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437739" name="shouldFetchTides" parent="CompPubServiceDelegate" startPc="268437661">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437813" name="initialize" parent="CompPubServiceDelegate" startPc="268437740">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437920" name="windDataToString" parent="CompPubServiceDelegate" startPc="268437814">
+            <param id="windData"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437933" name="decimalHoursSinceDayStart" parent="CompPubServiceDelegate" startPc="268437921">
+            <param id="dayStr"/>
+            <param id="timeStr"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438051" name="tidesCallback" parent="CompPubServiceDelegate" startPc="268437934">
+            <param id="responseCode"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="initialize" parent="BlowbergWebService">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438109" name="makeRequest" parent="BlowbergWebService" startPc="268438052">
+            <param id="url"/>
+            <param id="parameters"/>
+            <param id="callback"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438121" name="&lt;init&gt;" parent="blowberg_widgetGlanceView" startPc="268438110">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438141" name="&lt;init&gt;" parent="GlanceRez" startPc="268438122">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438172" name="onLayout" parent="blowberg_widgetGlanceView" startPc="268438142">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438187" name="initialize" parent="blowberg_widgetGlanceView" startPc="268438173">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438265" name="onUpdate" parent="blowberg_widgetGlanceView" startPc="268438188">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="ComplicationsPublisher">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438286" name="getApp" startPc="268438266">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438325" name="&lt;init&gt;" parent="blowberg_widgetView" startPc="268438287">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438345" name="&lt;init&gt;" parent="Rez" startPc="268438326">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438464" name="tidesToString" parent="ComplicationsPublisher" startPc="268438346">
+            <param id="tides"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438557" name="publishTideUpdates" parent="ComplicationsPublisher" startPc="268438465">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438649" name="publishWindUpdates" parent="ComplicationsPublisher" startPc="268438558">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438756" name="windDataToString" parent="ComplicationsPublisher" startPc="268438650">
+            <param id="windData"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="initialize" parent="ComplicationsPublisher">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onShow" parent="blowberg_widgetView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438792" name="onLayout" parent="blowberg_widgetView" startPc="268438757">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439972" name="drawTides" parent="blowberg_widgetView" startPc="268438793">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440031" name="getWindReadings" parent="blowberg_widgetView" startPc="268439973">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440077" name="interpCos" parent="blowberg_widgetView" startPc="268440032">
+            <param id="a"/>
+            <param id="b"/>
+            <param id="t"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440282" name="drawWind" parent="blowberg_widgetView" startPc="268440078">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440341" name="getTides" parent="blowberg_widgetView" startPc="268440283">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440356" name="initialize" parent="blowberg_widgetView" startPc="268440342">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onHide" parent="blowberg_widgetView">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440494" name="onUpdate" parent="blowberg_widgetView" startPc="268440357">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440652" name="MainLayout" parent="Layouts" startPc="268440495">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

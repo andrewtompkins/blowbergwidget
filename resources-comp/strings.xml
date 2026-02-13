@@ -1,0 +1,6 @@
+<strings>
+    <string id="windLongComp" scope="background">Wind</string>
+    <string id="windShortComp" scope="background">Wind</string>
+    <string id="tidesLongComp" scope="background">Tides</string>
+    <string id="tidesShortComp" scope="background">Tides</string>
+</strings>

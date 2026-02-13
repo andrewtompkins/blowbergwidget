@@ -1,0 +1,9 @@
+[ @file = "/private/var/folders/xf/3tqjbtcd2d5269bpc9w40sw40000gn/T/blowbergcommon-0.0.0.barrel11652850328015923753/content/blowberg-common.mc"; @line = 1; @symbol_moduledef = [blowberg_common,1,7,22]; ]
+module blowberg_common {
+    [ @file = "/private/var/folders/xf/3tqjbtcd2d5269bpc9w40sw40000gn/T/blowbergcommon-0.0.0.barrel11652850328015923753/content/blowberg-common.mc"; @line = 1; ]
+    <init> {
+    }
+}
+[ @file = "/private/var/folders/xf/3tqjbtcd2d5269bpc9w40sw40000gn/T/blowbergcommon-0.0.0.barrel11652850328015923753/content/blowberg-common.mc"; @line = 1; ]
+<init> {
+}

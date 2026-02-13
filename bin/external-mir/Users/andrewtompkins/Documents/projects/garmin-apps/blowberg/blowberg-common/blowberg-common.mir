@@ -1,0 +1,74 @@
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Application,3,14,25]; ]
+import Toybox.Application;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Communications,5,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 7; @symbol_moduledef = [BlowbergCommonBarrel,7,7,27]; ]
+module BlowbergCommonBarrel {
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 10; WindReadings = true; @symbol_functiondef = [getWindReadings,10,17,32]; @symbol_return<0> = [Array,10,38,43]; ]
+    function getWindReadings() as Array {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_10_44_20_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc" 11 12 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_10_44_20_8_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_10_44_20_8_stop" ]
+        %storedData.1 = local;
+        symbol [ storedData %storedData.1 11 16 26 ];
+        symbol [ Storage %tmp.2 11 29 36 ];
+        %tmp.2 = getv ? :Storage;
+        symbol [ getValue %tmp.3 11 37 45 ];
+        %tmp.3 = getv function %tmp.2 :getValue;
+        %tmp.4 = "windData";
+        %tmp.5 = invoke %tmp.2 %tmp.3(%tmp.4);
+        lputv %storedData.1 %tmp.5;
+        symbol [ storedData %storedData.1 11 16 26 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc" 12 12 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_12_12_14_12_if_stmt:
+        %tmp.6 = lgetv %storedData.1;
+        symbol [ storedData %tmp.6 12 16 26 ];
+        %tmp.7 = null;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        bf %tmp.8 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_12_12_14_12_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_12_12_14_12_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_12_36_14_12_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc" 13 16 ]
+        %tmp.9 = newa 0;
+        ret %tmp.9;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_12_36_14_12_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_12_12_14_12_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_12_12_14_12_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc" 16 12 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_16_12_18_12_if_stmt:
+        %tmp.10 = lgetv %storedData.1;
+        symbol [ storedData %tmp.10 16 18 28 ];
+        symbol [ Array %tmp.12 16 40 45 ];
+        %tmp.12 = getv ? :Array;
+        %tmp.13 = isa %tmp.10 %tmp.12;
+        %tmp.14 = not %tmp.13;
+        bf %tmp.14 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_16_12_18_12_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_16_12_18_12_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_16_48_18_12_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc" 17 16 ]
+        %tmp.15 = newa 0;
+        ret %tmp.15;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_16_48_18_12_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_16_12_18_12_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_16_12_18_12_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc" 19 12 ]
+        %tmp.16 = lgetv %storedData.1;
+        symbol [ storedData %tmp.16 19 19 29 ];
+        %tmp.17 = as %tmp.16 Array;
+        symbol [ Array %tmp.17 19 33 38 ];
+        ret %tmp.17;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_common_blowberg_common_mc_10_44_20_8_stop:
+    }
+}
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-common/blowberg-common.mc"; @line = 1; ]
+<init> {
+}

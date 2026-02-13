@@ -1,0 +1,1669 @@
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Application,3,14,25]; ]
+import Toybox.Application;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Communications,5,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [WatchUi,6,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 7; @symbol_importdef<0> = [Toybox,7,7,13]; @symbol_importdef<1> = [Application,7,14,25]; ]
+import Toybox.Application;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 8; @symbol_importdef<0> = [Toybox,8,7,13]; @symbol_importdef<1> = [Graphics,8,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 9; @symbol_importdef<0> = [Toybox,9,7,13]; @symbol_importdef<1> = [Lang,9,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 10; @symbol_importdef<0> = [Toybox,10,7,13]; @symbol_importdef<1> = [System,10,14,20]; ]
+import Toybox.System;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 11; @symbol_importdef<0> = [Toybox,11,7,13]; @symbol_importdef<1> = [WatchUi,11,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 12; @symbol_usingdef<0> = [Toybox,12,6,12]; @symbol_usingdef<1> = [Math,12,13,17]; ]
+using Toybox.Math;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 14; @symbol_usingdef<0> = [Toybox,14,6,12]; @symbol_usingdef<1> = [Time,14,13,17]; ]
+using Toybox.Time;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 15; @symbol_usingdef<0> = [Toybox,15,6,12]; @symbol_usingdef<1> = [Time,15,13,17]; @symbol_usingdef<2> = [Gregorian,15,18,27]; ]
+using Toybox.Time.Gregorian;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 17; @symbol_classdef = [blowberg_widgetGlanceView,17,6,31]; @symbol_extends<0> = [WatchUi,17,40,47]; @symbol_extends<1> = [GlanceView,17,48,58]; ]
+class blowberg_widgetGlanceView extends WatchUi.GlanceView {
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 17; ]
+    <init> {
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 19 15 ]
+        %tmp.1 = newa 0;
+        putv self :windData %tmp.1;
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 21 8 ]
+        %tmp.2 = newa 0;
+        putv self :_tides %tmp.2;
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 22 8 ]
+        %tmp.3 = newa 0;
+        putv self :_windData %tmp.3;
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 17; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 19; @position = 15; @symbol_vardef = [windData,19,15,23]; @symbol_type<0> = [Array,19,27,32]; ]
+    protected
+    var windData as Array;
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 21; @position = 8; @symbol_vardef = [_tides,21,8,14]; ]
+    var _tides;
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 22; @position = 8; @symbol_vardef = [_windData,22,8,17]; ]
+    var _windData;
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 24; @symbol_functiondef = [initialize,24,13,23]; ]
+    function initialize() as Void {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_24_26_27_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 25 8 ]
+        symbol [ View %tmp.2 25 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 25 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_24_26_27_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 30; @symbol_functiondef = [onLayout,30,13,21]; @symbol_param<0> = [dc,30,22,24]; @symbol_param<0>_type<0> = [Dc,30,28,30]; ]
+    function onLayout(dc as Dc) as Void {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_30_40_32_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 31 8 ]
+        %tmp.1 = self;
+        symbol [ setLayout %tmp.2 31 8 17 ];
+        %tmp.2 = getv function %tmp.1 :setLayout;
+        symbol [ Rez %tmp.4 31 18 21 ];
+        %tmp.4 = getv ? :Rez;
+        symbol [ Layouts %tmp.5 31 22 29 ];
+        %tmp.5 = getv %tmp.4 :Layouts;
+        symbol [ MainLayout %tmp.6 31 30 40 ];
+        %tmp.6 = getv function %tmp.5 :MainLayout;
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 31 41 43 ];
+        %tmp.8 = invoke %tmp.5 %tmp.6(%tmp.7);
+        invoke %tmp.1 %tmp.2(%tmp.8);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_30_40_32_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 37; @symbol_functiondef = [onShow,37,13,19]; ]
+    function onShow() as Void {
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 44; @symbol_functiondef = [onUpdate,44,13,21]; @symbol_param<0> = [dc,44,22,24]; @symbol_param<0>_type<0> = [Dc,44,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_44_40_56_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 46 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 46 8 10 ];
+        symbol [ setClip %tmp.2 46 11 18 ];
+        %tmp.2 = getv function %tmp.1 :setClip;
+        %tmp.3 = 0;
+        %tmp.4 = 0;
+        %tmp.5 = lgetv %dc;
+        symbol [ dc %tmp.5 46 25 27 ];
+        symbol [ getWidth %tmp.6 46 28 36 ];
+        %tmp.6 = getv function %tmp.5 :getWidth;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        %tmp.8 = lgetv %dc;
+        symbol [ dc %tmp.8 46 40 42 ];
+        symbol [ getHeight %tmp.9 46 43 52 ];
+        %tmp.9 = getv function %tmp.8 :getHeight;
+        %tmp.10 = invoke %tmp.8 %tmp.9();
+        invoke %tmp.1 %tmp.2(%tmp.3, %tmp.4, %tmp.7, %tmp.10);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 47 8 ]
+        %tmp.11 = lgetv %dc;
+        symbol [ dc %tmp.11 47 8 10 ];
+        symbol [ clear %tmp.12 47 11 16 ];
+        %tmp.12 = getv function %tmp.11 :clear;
+        invoke %tmp.11 %tmp.12();
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 50 8 ]
+        %tmp.13 = self;
+        symbol [ getTides %tmp.14 50 17 25 ];
+        %tmp.14 = getv function %tmp.13 :getTides;
+        %tmp.15 = invoke %tmp.13 %tmp.14();
+        symbol [ _tides ? 50 8 14 ];
+        putv self :_tides %tmp.15;
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 51 8 ]
+        %tmp.16 = self;
+        symbol [ getWindReadings %tmp.17 51 20 35 ];
+        %tmp.17 = getv function %tmp.16 :getWindReadings;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        symbol [ _windData ? 51 8 17 ];
+        putv self :_windData %tmp.18;
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 54 8 ]
+        %tmp.19 = self;
+        symbol [ drawTides %tmp.20 54 8 17 ];
+        %tmp.20 = getv function %tmp.19 :drawTides;
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 54 18 20 ];
+        invoke %tmp.19 %tmp.20(%tmp.21);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 55 8 ]
+        %tmp.22 = self;
+        symbol [ drawWind %tmp.23 55 8 16 ];
+        %tmp.23 = getv function %tmp.22 :drawWind;
+        %tmp.24 = lgetv %dc;
+        symbol [ dc %tmp.24 55 17 19 ];
+        invoke %tmp.22 %tmp.23(%tmp.24);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_44_40_56_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 61; @symbol_functiondef = [onHide,61,13,19]; ]
+    function onHide() as Void {
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 65; @symbol_functiondef = [getWindReadings,65,13,28]; @symbol_return<0> = [Array,65,34,39]; ]
+    function getWindReadings() as Array {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_65_40_75_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 66 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_65_40_75_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_65_40_75_4_stop" ]
+        %storedData.1 = local;
+        symbol [ storedData %storedData.1 66 12 22 ];
+        symbol [ Storage %tmp.2 66 25 32 ];
+        %tmp.2 = getv ? :Storage;
+        symbol [ getValue %tmp.3 66 33 41 ];
+        %tmp.3 = getv function %tmp.2 :getValue;
+        %tmp.4 = "windData";
+        %tmp.5 = invoke %tmp.2 %tmp.3(%tmp.4);
+        lputv %storedData.1 %tmp.5;
+        symbol [ storedData %storedData.1 66 12 22 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 67 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_67_8_69_8_if_stmt:
+        %tmp.6 = lgetv %storedData.1;
+        symbol [ storedData %tmp.6 67 12 22 ];
+        %tmp.7 = null;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        bf %tmp.8 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_67_8_69_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_67_8_69_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_67_32_69_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 68 12 ]
+        %tmp.9 = newa 0;
+        ret %tmp.9;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_67_32_69_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_67_8_69_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_67_8_69_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 71 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_71_8_73_8_if_stmt:
+        %tmp.10 = lgetv %storedData.1;
+        symbol [ storedData %tmp.10 71 14 24 ];
+        symbol [ Array %tmp.12 71 36 41 ];
+        %tmp.12 = getv ? :Array;
+        %tmp.13 = isa %tmp.10 %tmp.12;
+        %tmp.14 = not %tmp.13;
+        bf %tmp.14 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_71_8_73_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_71_8_73_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_71_44_73_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 72 12 ]
+        %tmp.15 = newa 0;
+        ret %tmp.15;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_71_44_73_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_71_8_73_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_71_8_73_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 74 8 ]
+        %tmp.16 = lgetv %storedData.1;
+        symbol [ storedData %tmp.16 74 15 25 ];
+        %tmp.17 = as %tmp.16 Array;
+        symbol [ Array %tmp.17 74 29 34 ];
+        ret %tmp.17;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_65_40_75_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 77; @symbol_functiondef = [getTides,77,13,21]; @symbol_return<0> = [Array,77,27,32]; ]
+    function getTides() as Array {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_77_33_86_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 78 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_77_33_86_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_77_33_86_4_stop" ]
+        %storedData.1 = local;
+        symbol [ storedData %storedData.1 78 12 22 ];
+        symbol [ Storage %tmp.2 78 25 32 ];
+        %tmp.2 = getv ? :Storage;
+        symbol [ getValue %tmp.3 78 33 41 ];
+        %tmp.3 = getv function %tmp.2 :getValue;
+        %tmp.4 = "tides";
+        %tmp.5 = invoke %tmp.2 %tmp.3(%tmp.4);
+        lputv %storedData.1 %tmp.5;
+        symbol [ storedData %storedData.1 78 12 22 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 79 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_79_8_81_8_if_stmt:
+        %tmp.6 = lgetv %storedData.1;
+        symbol [ storedData %tmp.6 79 12 22 ];
+        %tmp.7 = null;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        bf %tmp.8 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_79_8_81_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_79_8_81_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_79_32_81_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 80 12 ]
+        %tmp.9 = newa 0;
+        ret %tmp.9;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_79_32_81_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_79_8_81_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_79_8_81_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 82 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_82_8_84_8_if_stmt:
+        %tmp.10 = lgetv %storedData.1;
+        symbol [ storedData %tmp.10 82 14 24 ];
+        symbol [ Array %tmp.12 82 36 41 ];
+        %tmp.12 = getv ? :Array;
+        %tmp.13 = isa %tmp.10 %tmp.12;
+        %tmp.14 = not %tmp.13;
+        bf %tmp.14 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_82_8_84_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_82_8_84_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_82_44_84_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 83 12 ]
+        %tmp.15 = newa 0;
+        ret %tmp.15;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_82_44_84_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_82_8_84_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_82_8_84_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 85 8 ]
+        %tmp.16 = lgetv %storedData.1;
+        symbol [ storedData %tmp.16 85 15 25 ];
+        %tmp.17 = as %tmp.16 Array;
+        symbol [ Array %tmp.17 85 29 34 ];
+        ret %tmp.17;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_77_33_86_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 88; @symbol_functiondef = [drawTides,88,9,18]; @symbol_param<0> = [dc,88,19,21]; @symbol_param<0>_type<0> = [Dc,88,25,27]; ]
+    function drawTides(dc as Dc) as Void {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 90 4 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_4_92_4_if_stmt:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_8_90_43_begin:
+        symbol [ _tides %tmp.2 90 8 14 ];
+        %tmp.2 = getv ? :_tides;
+        %tmp.3 = null;
+        %tmp.4 = eq %tmp.2 %tmp.3;
+        bt %tmp.4 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_4_92_4_if_true;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_26_90_43_false:
+        symbol [ _tides %tmp.6 90 26 32 ];
+        %tmp.6 = getv ? :_tides;
+        %tmp.7 = as %tmp.6 { (!Null) };
+        symbol [ size %tmp.8 90 33 37 ];
+        %tmp.8 = getv function %tmp.7 :size;
+        %tmp.9 = invoke %tmp.7 %tmp.8();
+        %tmp.10 = 0;
+        %tmp.11 = eq %tmp.9 %tmp.10;
+        push %tmp.11;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_26_90_43_end:
+        %tmp.12 = phi [%tmp.4 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_8_90_43_begin] [%tmp.11 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_26_90_43_false] [%tmp.12 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_26_90_43_end];
+        bf %tmp.12 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_4_92_4_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_4_92_4_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_46_92_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 91 8 ]
+        ret ?;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_46_92_4_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_4_92_4_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_90_4_92_4_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 95 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %WINDOW_HOURS.1 = local;
+        symbol [ WINDOW_HOURS %WINDOW_HOURS.1 95 8 20 ];
+        %tmp.13 = 36.0;
+        lputv %WINDOW_HOURS.1 %tmp.13;
+        symbol [ WINDOW_HOURS %WINDOW_HOURS.1 95 8 20 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 96 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %BAR_AREA_H.2 = local;
+        symbol [ BAR_AREA_H %BAR_AREA_H.2 96 8 18 ];
+        %tmp.14 = 45;
+        lputv %BAR_AREA_H.2 %tmp.14;
+        symbol [ BAR_AREA_H %BAR_AREA_H.2 96 8 18 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 97 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %BAR_WIDTH.3 = local;
+        symbol [ BAR_WIDTH %BAR_WIDTH.3 97 8 17 ];
+        %tmp.15 = 2;
+        lputv %BAR_WIDTH.3 %tmp.15;
+        symbol [ BAR_WIDTH %BAR_WIDTH.3 97 8 17 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 98 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %GAP_WIDTH.4 = local;
+        symbol [ GAP_WIDTH %GAP_WIDTH.4 98 8 17 ];
+        %tmp.16 = 1;
+        lputv %GAP_WIDTH.4 %tmp.16;
+        symbol [ GAP_WIDTH %GAP_WIDTH.4 98 8 17 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 99 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %POINT_SIZE.5 = local;
+        symbol [ POINT_SIZE %POINT_SIZE.5 99 8 18 ];
+        %tmp.17 = 4;
+        lputv %POINT_SIZE.5 %tmp.17;
+        symbol [ POINT_SIZE %POINT_SIZE.5 99 8 18 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 100 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %MIN_BAR_HEIGHT.6 = local;
+        symbol [ MIN_BAR_HEIGHT %MIN_BAR_HEIGHT.6 100 8 22 ];
+        %tmp.18 = 3;
+        lputv %MIN_BAR_HEIGHT.6 %tmp.18;
+        symbol [ MIN_BAR_HEIGHT %MIN_BAR_HEIGHT.6 100 8 22 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 102 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %screenW.7 = local;
+        symbol [ screenW %screenW.7 102 8 15 ];
+        %tmp.19 = lgetv %dc;
+        symbol [ dc %tmp.19 102 18 20 ];
+        symbol [ getWidth %tmp.20 102 21 29 ];
+        %tmp.20 = getv function %tmp.19 :getWidth;
+        %tmp.21 = invoke %tmp.19 %tmp.20();
+        lputv %screenW.7 %tmp.21;
+        symbol [ screenW %screenW.7 102 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 103 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %screenH.8 = local;
+        symbol [ screenH %screenH.8 103 8 15 ];
+        %tmp.22 = lgetv %dc;
+        symbol [ dc %tmp.22 103 18 20 ];
+        symbol [ getHeight %tmp.23 103 21 30 ];
+        %tmp.23 = getv function %tmp.22 :getHeight;
+        %tmp.24 = invoke %tmp.22 %tmp.23();
+        lputv %screenH.8 %tmp.24;
+        symbol [ screenH %screenH.8 103 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 104 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %bottomY.9 = local;
+        symbol [ bottomY %bottomY.9 104 8 15 ];
+        %tmp.25 = lgetv %screenH.8;
+        symbol [ screenH %tmp.25 104 18 25 ];
+        lputv %bottomY.9 %tmp.25;
+        symbol [ bottomY %bottomY.9 104 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 107 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %now.10 = local;
+        symbol [ now %now.10 107 8 11 ];
+        symbol [ System %tmp.26 107 14 20 ];
+        %tmp.26 = getm $.Toybox.System;
+        symbol [ getClockTime %tmp.27 107 21 33 ];
+        %tmp.27 = getv function %tmp.26 :getClockTime;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        lputv %now.10 %tmp.28;
+        symbol [ now %now.10 107 8 11 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 108 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %clockHour.11 = local;
+        symbol [ clockHour %clockHour.11 108 8 17 ];
+        %tmp.29 = lgetv %now.10;
+        symbol [ now %tmp.29 108 20 23 ];
+        symbol [ hour %tmp.30 108 24 28 ];
+        %tmp.30 = getv %tmp.29 :hour;
+        %tmp.31 = lgetv %now.10;
+        symbol [ now %tmp.31 108 32 35 ];
+        symbol [ min %tmp.32 108 36 39 ];
+        %tmp.32 = getv %tmp.31 :min;
+        %tmp.33 = 60.0;
+        %tmp.34 = div %tmp.32 %tmp.33;
+        %tmp.35 = add %tmp.30 %tmp.34;
+        lputv %clockHour.11 %tmp.35;
+        symbol [ clockHour %clockHour.11 108 8 17 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 111 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %closest.12 = local;
+        symbol [ closest %closest.12 111 8 15 ];
+        symbol [ _tides %tmp.37 111 18 24 ];
+        %tmp.37 = getv ? :_tides;
+        %tmp.38 = 0;
+        %tmp.39 = agetv %tmp.37 %tmp.38;
+        lputv %closest.12 %tmp.39;
+        symbol [ closest %closest.12 111 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 112 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %minDiff.13 = local;
+        symbol [ minDiff %minDiff.13 112 8 15 ];
+        %tmp.40 = 999.0;
+        lputv %minDiff.13 %tmp.40;
+        symbol [ minDiff %minDiff.13 112 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 113 4 ]
+        for @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_test @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_incr @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_init:
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_begin" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_end" ]
+        %i.14 = local;
+        symbol [ i %i.14 113 13 14 ];
+        %tmp.41 = 0;
+        lputv %i.14 %tmp.41;
+        symbol [ i %i.14 113 13 14 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_test:
+        %tmp.42 = lgetv %i.14;
+        symbol [ i %tmp.42 113 20 21 ];
+        symbol [ _tides %tmp.44 113 24 30 ];
+        %tmp.44 = getv ? :_tides;
+        symbol [ size %tmp.45 113 31 35 ];
+        %tmp.45 = getv function %tmp.44 :size;
+        %tmp.46 = invoke %tmp.44 %tmp.45();
+        %tmp.47 = lt %tmp.42 %tmp.46;
+        bf %tmp.47 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_begin:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 114 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_stop" ]
+        %time.15 = local;
+        symbol [ time %time.15 114 12 16 ];
+        symbol [ _tides %tmp.49 114 19 25 ];
+        %tmp.49 = getv ? :_tides;
+        %tmp.50 = lgetv %i.14;
+        symbol [ i %tmp.50 114 26 27 ];
+        %tmp.51 = agetv %tmp.49 %tmp.50;
+        %tmp.52 = "time";
+        %tmp.53 = agetv %tmp.51 %tmp.52;
+        lputv %time.15 %tmp.53;
+        symbol [ time %time.15 114 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 115 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_stop" ]
+        %tideHourOfDay.16 = local;
+        symbol [ tideHourOfDay %tideHourOfDay.16 115 12 25 ];
+        %tmp.54 = lgetv %time.15;
+        symbol [ time %tmp.54 115 28 32 ];
+        symbol [ Math %tmp.55 115 36 40 ];
+        %tmp.55 = getm $.Toybox.Math;
+        symbol [ floor %tmp.56 115 41 46 ];
+        %tmp.56 = getv function %tmp.55 :floor;
+        %tmp.57 = lgetv %time.15;
+        symbol [ time %tmp.57 115 47 51 ];
+        %tmp.58 = 24.0;
+        %tmp.59 = div %tmp.57 %tmp.58;
+        %tmp.60 = invoke %tmp.55 %tmp.56(%tmp.59);
+        %tmp.61 = 24.0;
+        %tmp.62 = mul %tmp.60 %tmp.61;
+        %tmp.63 = sub %tmp.54 %tmp.62;
+        lputv %tideHourOfDay.16 %tmp.63;
+        symbol [ tideHourOfDay %tideHourOfDay.16 115 12 25 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 116 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_stop" ]
+        %diff.17 = local;
+        symbol [ diff %diff.17 116 12 16 ];
+        %tmp.64 = lgetv %tideHourOfDay.16;
+        symbol [ tideHourOfDay %tmp.64 116 19 32 ];
+        %tmp.65 = lgetv %clockHour.11;
+        symbol [ clockHour %tmp.65 116 35 44 ];
+        %tmp.66 = sub %tmp.64 %tmp.65;
+        lputv %diff.17 %tmp.66;
+        symbol [ diff %diff.17 116 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 117 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_117_8_117_38_if_stmt:
+        %tmp.67 = lgetv %diff.17;
+        symbol [ diff %tmp.67 117 12 16 ];
+        %tmp.68 = 0;
+        %tmp.69 = lt %tmp.67 %tmp.68;
+        bf %tmp.69 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_117_8_117_38_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_117_8_117_38_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_117_22_117_38_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 117 24 ]
+        %tmp.70 = lgetv %diff.17;
+        symbol [ diff %tmp.70 117 32 36 ];
+        %tmp.71 = sub 0 %tmp.70;
+        lputv %diff.17 %tmp.71;
+        symbol [ diff %diff.17 117 24 28 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_117_22_117_38_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_117_8_117_38_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_117_8_117_38_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 118 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_118_8_121_8_if_stmt:
+        %tmp.72 = lgetv %diff.17;
+        symbol [ diff %tmp.72 118 12 16 ];
+        %tmp.73 = lgetv %minDiff.13;
+        symbol [ minDiff %tmp.73 118 19 26 ];
+        %tmp.74 = lt %tmp.72 %tmp.73;
+        bf %tmp.74 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_118_8_121_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_118_8_121_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_118_28_121_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 119 12 ]
+        %tmp.75 = lgetv %diff.17;
+        symbol [ diff %tmp.75 119 22 26 ];
+        lputv %minDiff.13 %tmp.75;
+        symbol [ minDiff %minDiff.13 119 12 19 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 120 12 ]
+        symbol [ _tides %tmp.77 120 22 28 ];
+        %tmp.77 = getv ? :_tides;
+        %tmp.78 = lgetv %i.14;
+        symbol [ i %tmp.78 120 29 30 ];
+        %tmp.79 = agetv %tmp.77 %tmp.78;
+        lputv %closest.12 %tmp.79;
+        symbol [ closest %closest.12 120 12 19 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_118_28_121_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_118_8_121_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_118_8_121_8_if_end:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_44_122_4_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_incr:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 113 ]
+        %tmp.82 = lgetv %i.14;
+        symbol [ i %tmp.82 113 39 40 ];
+        %tmp.83 = add %tmp.82 1;
+        lputv %i.14 %tmp.83;
+        symbol [ i %i.14 113 39 40 ];
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_test;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_113_4_122_4_for_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 124 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %baseDay.18 = local;
+        symbol [ baseDay %baseDay.18 124 8 15 ];
+        symbol [ Math %tmp.84 124 18 22 ];
+        %tmp.84 = getm $.Toybox.Math;
+        symbol [ floor %tmp.85 124 23 28 ];
+        %tmp.85 = getv function %tmp.84 :floor;
+        %tmp.86 = lgetv %closest.12;
+        symbol [ closest %tmp.86 124 29 36 ];
+        %tmp.87 = "time";
+        %tmp.88 = agetv %tmp.86 %tmp.87;
+        %tmp.89 = 24.0;
+        %tmp.90 = div %tmp.88 %tmp.89;
+        %tmp.91 = invoke %tmp.84 %tmp.85(%tmp.90);
+        lputv %baseDay.18 %tmp.91;
+        symbol [ baseDay %baseDay.18 124 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 125 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %currentHour.19 = local;
+        symbol [ currentHour %currentHour.19 125 8 19 ];
+        %tmp.92 = lgetv %baseDay.18;
+        symbol [ baseDay %tmp.92 125 22 29 ];
+        %tmp.93 = 24.0;
+        %tmp.94 = mul %tmp.92 %tmp.93;
+        %tmp.95 = lgetv %clockHour.11;
+        symbol [ clockHour %tmp.95 125 39 48 ];
+        %tmp.96 = add %tmp.94 %tmp.95;
+        lputv %currentHour.19 %tmp.96;
+        symbol [ currentHour %currentHour.19 125 8 19 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 128 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %halfWindow.20 = local;
+        symbol [ halfWindow %halfWindow.20 128 8 18 ];
+        %tmp.97 = lgetv %WINDOW_HOURS.1;
+        symbol [ WINDOW_HOURS %tmp.97 128 22 34 ];
+        %tmp.98 = 2.0;
+        %tmp.99 = div %tmp.97 %tmp.98;
+        lputv %halfWindow.20 %tmp.99;
+        symbol [ halfWindow %halfWindow.20 128 8 18 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 129 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %windowStart.21 = local;
+        symbol [ windowStart %windowStart.21 129 8 19 ];
+        %tmp.100 = lgetv %currentHour.19;
+        symbol [ currentHour %tmp.100 129 22 33 ];
+        %tmp.101 = lgetv %halfWindow.20;
+        symbol [ halfWindow %tmp.101 129 36 46 ];
+        %tmp.102 = sub %tmp.100 %tmp.101;
+        lputv %windowStart.21 %tmp.102;
+        symbol [ windowStart %windowStart.21 129 8 19 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 130 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %windowEnd.22 = local;
+        symbol [ windowEnd %windowEnd.22 130 8 17 ];
+        %tmp.103 = lgetv %currentHour.19;
+        symbol [ currentHour %tmp.103 130 22 33 ];
+        %tmp.104 = lgetv %halfWindow.20;
+        symbol [ halfWindow %tmp.104 130 36 46 ];
+        %tmp.105 = add %tmp.103 %tmp.104;
+        lputv %windowEnd.22 %tmp.105;
+        symbol [ windowEnd %windowEnd.22 130 8 17 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 131 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %duration.23 = local;
+        symbol [ duration %duration.23 131 8 16 ];
+        %tmp.106 = lgetv %windowEnd.22;
+        symbol [ windowEnd %tmp.106 131 22 31 ];
+        %tmp.107 = lgetv %windowStart.21;
+        symbol [ windowStart %tmp.107 131 34 45 ];
+        %tmp.108 = sub %tmp.106 %tmp.107;
+        lputv %duration.23 %tmp.108;
+        symbol [ duration %duration.23 131 8 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 134 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %minH.24 = local;
+        symbol [ minH %minH.24 134 8 12 ];
+        symbol [ _tides %tmp.110 134 15 21 ];
+        %tmp.110 = getv ? :_tides;
+        %tmp.111 = 0;
+        %tmp.112 = agetv %tmp.110 %tmp.111;
+        %tmp.113 = "height";
+        %tmp.114 = agetv %tmp.112 %tmp.113;
+        lputv %minH.24 %tmp.114;
+        symbol [ minH %minH.24 134 8 12 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 135 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %maxH.25 = local;
+        symbol [ maxH %maxH.25 135 8 12 ];
+        symbol [ _tides %tmp.116 135 15 21 ];
+        %tmp.116 = getv ? :_tides;
+        %tmp.117 = 0;
+        %tmp.118 = agetv %tmp.116 %tmp.117;
+        %tmp.119 = "height";
+        %tmp.120 = agetv %tmp.118 %tmp.119;
+        lputv %maxH.25 %tmp.120;
+        symbol [ maxH %maxH.25 135 8 12 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 136 4 ]
+        for @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_test @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_incr @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_init:
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_begin" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_end" ]
+        %i.26 = local;
+        symbol [ i %i.26 136 13 14 ];
+        %tmp.121 = 1;
+        lputv %i.26 %tmp.121;
+        symbol [ i %i.26 136 13 14 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_test:
+        %tmp.122 = lgetv %i.26;
+        symbol [ i %tmp.122 136 20 21 ];
+        symbol [ _tides %tmp.124 136 24 30 ];
+        %tmp.124 = getv ? :_tides;
+        symbol [ size %tmp.125 136 31 35 ];
+        %tmp.125 = getv function %tmp.124 :size;
+        %tmp.126 = invoke %tmp.124 %tmp.125();
+        %tmp.127 = lt %tmp.122 %tmp.126;
+        bf %tmp.127 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_begin:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_44_140_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 137 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_44_140_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_44_140_4_stop" ]
+        %h.27 = local;
+        symbol [ h %h.27 137 12 13 ];
+        symbol [ _tides %tmp.129 137 16 22 ];
+        %tmp.129 = getv ? :_tides;
+        %tmp.130 = lgetv %i.26;
+        symbol [ i %tmp.130 137 23 24 ];
+        %tmp.131 = agetv %tmp.129 %tmp.130;
+        %tmp.132 = "height";
+        %tmp.133 = agetv %tmp.131 %tmp.132;
+        lputv %h.27 %tmp.133;
+        symbol [ h %h.27 137 12 13 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 138 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_138_8_138_34_if_stmt:
+        %tmp.134 = lgetv %h.27;
+        symbol [ h %tmp.134 138 12 13 ];
+        %tmp.135 = lgetv %minH.24;
+        symbol [ minH %tmp.135 138 16 20 ];
+        %tmp.136 = lt %tmp.134 %tmp.135;
+        bf %tmp.136 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_138_8_138_34_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_138_8_138_34_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_138_22_138_34_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 138 24 ]
+        %tmp.137 = lgetv %h.27;
+        symbol [ h %tmp.137 138 31 32 ];
+        lputv %minH.24 %tmp.137;
+        symbol [ minH %minH.24 138 24 28 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_138_22_138_34_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_138_8_138_34_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_138_8_138_34_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 139 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_139_8_139_34_if_stmt:
+        %tmp.138 = lgetv %h.27;
+        symbol [ h %tmp.138 139 12 13 ];
+        %tmp.139 = lgetv %maxH.25;
+        symbol [ maxH %tmp.139 139 16 20 ];
+        %tmp.140 = gt %tmp.138 %tmp.139;
+        bf %tmp.140 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_139_8_139_34_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_139_8_139_34_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_139_22_139_34_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 139 24 ]
+        %tmp.141 = lgetv %h.27;
+        symbol [ h %tmp.141 139 31 32 ];
+        lputv %maxH.25 %tmp.141;
+        symbol [ maxH %maxH.25 139 24 28 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_139_22_139_34_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_139_8_139_34_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_139_8_139_34_if_end:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_44_140_4_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_incr:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 136 ]
+        %tmp.144 = lgetv %i.26;
+        symbol [ i %tmp.144 136 39 40 ];
+        %tmp.145 = add %tmp.144 1;
+        lputv %i.26 %tmp.145;
+        symbol [ i %i.26 136 39 40 ];
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_test;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_136_4_140_4_for_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 143 4 ]
+        %tmp.146 = lgetv %dc;
+        symbol [ dc %tmp.146 143 4 6 ];
+        symbol [ setColor %tmp.147 143 7 15 ];
+        %tmp.147 = getv function %tmp.146 :setColor;
+        symbol [ Graphics %tmp.148 143 16 24 ];
+        %tmp.148 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLUE %tmp.149 143 25 35 ];
+        %tmp.149 = getv %tmp.148 :COLOR_BLUE;
+        symbol [ Graphics %tmp.150 143 37 45 ];
+        %tmp.150 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.151 143 46 63 ];
+        %tmp.151 = getv %tmp.150 :COLOR_TRANSPARENT;
+        invoke %tmp.146 %tmp.147(%tmp.149, %tmp.151);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 145 4 ]
+        for @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_test @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_incr @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_init:
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_begin" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_end" ]
+        %x.28 = local;
+        symbol [ x %x.28 145 13 14 ];
+        %tmp.152 = 0;
+        lputv %x.28 %tmp.152;
+        symbol [ x %x.28 145 13 14 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_test:
+        %tmp.153 = lgetv %x.28;
+        symbol [ x %tmp.153 145 20 21 ];
+        %tmp.154 = lgetv %screenW.7;
+        symbol [ screenW %tmp.154 145 24 31 ];
+        %tmp.155 = lt %tmp.153 %tmp.154;
+        bf %tmp.155 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_begin:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 148 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %t.29 = local;
+        symbol [ t %t.29 148 12 13 ];
+        %tmp.156 = lgetv %windowStart.21;
+        symbol [ windowStart %tmp.156 148 16 27 ];
+        %tmp.157 = lgetv %x.28;
+        symbol [ x %tmp.157 148 32 33 ];
+        %tmp.158 = lgetv %BAR_WIDTH.3;
+        symbol [ BAR_WIDTH %tmp.158 148 36 45 ];
+        %tmp.159 = 2.0;
+        %tmp.160 = div %tmp.158 %tmp.159;
+        %tmp.161 = add %tmp.157 %tmp.160;
+        %tmp.162 = lgetv %screenW.7;
+        symbol [ screenW %tmp.162 148 53 60 ];
+        %tmp.163 = div %tmp.161 %tmp.162;
+        %tmp.164 = lgetv %duration.23;
+        symbol [ duration %tmp.164 148 64 72 ];
+        %tmp.165 = mul %tmp.163 %tmp.164;
+        %tmp.166 = add %tmp.156 %tmp.165;
+        lputv %t.29 %tmp.166;
+        symbol [ t %t.29 148 12 13 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 151 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %prev.30 = local;
+        symbol [ prev %prev.30 151 12 16 ];
+        symbol [ _tides %tmp.168 151 19 25 ];
+        %tmp.168 = getv ? :_tides;
+        %tmp.169 = 0;
+        %tmp.170 = agetv %tmp.168 %tmp.169;
+        lputv %prev.30 %tmp.170;
+        symbol [ prev %prev.30 151 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 152 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %next.31 = local;
+        symbol [ next %next.31 152 12 16 ];
+        symbol [ _tides %tmp.172 152 19 25 ];
+        %tmp.172 = getv ? :_tides;
+        %tmp.173 = 1;
+        %tmp.174 = agetv %tmp.172 %tmp.173;
+        lputv %next.31 %tmp.174;
+        symbol [ next %next.31 152 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 154 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_8_166_8_if_stmt:
+        %tmp.175 = lgetv %t.29;
+        symbol [ t %tmp.175 154 12 13 ];
+        symbol [ _tides %tmp.177 154 17 23 ];
+        %tmp.177 = getv ? :_tides;
+        symbol [ _tides %tmp.179 154 24 30 ];
+        %tmp.179 = getv ? :_tides;
+        symbol [ size %tmp.180 154 31 35 ];
+        %tmp.180 = getv function %tmp.179 :size;
+        %tmp.181 = invoke %tmp.179 %tmp.180();
+        %tmp.182 = 1;
+        %tmp.183 = sub %tmp.181 %tmp.182;
+        %tmp.184 = agetv %tmp.177 %tmp.183;
+        %tmp.185 = "time";
+        %tmp.186 = agetv %tmp.184 %tmp.185;
+        %tmp.187 = gte %tmp.175 %tmp.186;
+        bf %tmp.187 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_8_166_8_if_false;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_8_166_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_50_157_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 155 12 ]
+        symbol [ _tides %tmp.189 155 19 25 ];
+        %tmp.189 = getv ? :_tides;
+        symbol [ _tides %tmp.191 155 26 32 ];
+        %tmp.191 = getv ? :_tides;
+        symbol [ size %tmp.192 155 33 37 ];
+        %tmp.192 = getv function %tmp.191 :size;
+        %tmp.193 = invoke %tmp.191 %tmp.192();
+        %tmp.194 = 2;
+        %tmp.195 = sub %tmp.193 %tmp.194;
+        %tmp.196 = agetv %tmp.189 %tmp.195;
+        lputv %prev.30 %tmp.196;
+        symbol [ prev %prev.30 155 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 156 12 ]
+        symbol [ _tides %tmp.198 156 19 25 ];
+        %tmp.198 = getv ? :_tides;
+        symbol [ _tides %tmp.200 156 26 32 ];
+        %tmp.200 = getv ? :_tides;
+        symbol [ size %tmp.201 156 33 37 ];
+        %tmp.201 = getv function %tmp.200 :size;
+        %tmp.202 = invoke %tmp.200 %tmp.201();
+        %tmp.203 = 1;
+        %tmp.204 = sub %tmp.202 %tmp.203;
+        %tmp.205 = agetv %tmp.198 %tmp.204;
+        lputv %next.31 %tmp.205;
+        symbol [ next %next.31 156 12 16 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_50_157_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_8_166_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_8_166_8_if_false:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 158 13 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_158_13_166_8_if_stmt:
+        %tmp.206 = lgetv %t.29;
+        symbol [ t %tmp.206 158 17 18 ];
+        symbol [ _tides %tmp.208 158 21 27 ];
+        %tmp.208 = getv ? :_tides;
+        %tmp.209 = 0;
+        %tmp.210 = agetv %tmp.208 %tmp.209;
+        %tmp.211 = "time";
+        %tmp.212 = agetv %tmp.210 %tmp.211;
+        %tmp.213 = gt %tmp.206 %tmp.212;
+        bf %tmp.213 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_158_13_166_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_158_13_166_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_158_40_166_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 159 12 ]
+        for @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_test @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_incr @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_init:
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_begin" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_end" ]
+        %i.32 = local;
+        symbol [ i %i.32 159 21 22 ];
+        %tmp.214 = 0;
+        lputv %i.32 %tmp.214;
+        symbol [ i %i.32 159 21 22 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_test:
+        %tmp.215 = lgetv %i.32;
+        symbol [ i %tmp.215 159 28 29 ];
+        symbol [ _tides %tmp.217 159 32 38 ];
+        %tmp.217 = getv ? :_tides;
+        symbol [ size %tmp.218 159 39 43 ];
+        %tmp.218 = getv function %tmp.217 :size;
+        %tmp.219 = invoke %tmp.217 %tmp.218();
+        %tmp.220 = 1;
+        %tmp.221 = sub %tmp.219 %tmp.220;
+        %tmp.222 = lt %tmp.215 %tmp.221;
+        bf %tmp.222 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_begin:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_56_165_12_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 160 16 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_16_164_16_if_stmt:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_20_160_69_begin:
+        %tmp.223 = lgetv %t.29;
+        symbol [ t %tmp.223 160 20 21 ];
+        symbol [ _tides %tmp.225 160 25 31 ];
+        %tmp.225 = getv ? :_tides;
+        %tmp.226 = lgetv %i.32;
+        symbol [ i %tmp.226 160 32 33 ];
+        %tmp.227 = agetv %tmp.225 %tmp.226;
+        %tmp.228 = "time";
+        %tmp.229 = agetv %tmp.227 %tmp.228;
+        %tmp.230 = gte %tmp.223 %tmp.229;
+        bf %tmp.230 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_16_164_16_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_46_160_69_true:
+        %tmp.231 = lgetv %t.29;
+        symbol [ t %tmp.231 160 46 47 ];
+        symbol [ _tides %tmp.233 160 51 57 ];
+        %tmp.233 = getv ? :_tides;
+        %tmp.234 = lgetv %i.32;
+        symbol [ i %tmp.234 160 58 59 ];
+        %tmp.235 = 1;
+        %tmp.236 = add %tmp.234 %tmp.235;
+        %tmp.237 = agetv %tmp.233 %tmp.236;
+        %tmp.238 = "time";
+        %tmp.239 = agetv %tmp.237 %tmp.238;
+        %tmp.240 = lte %tmp.231 %tmp.239;
+        push %tmp.240;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_46_160_69_end:
+        %tmp.241 = phi [%tmp.230 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_20_160_69_begin] [%tmp.240 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_46_160_69_true] [%tmp.241 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_46_160_69_end];
+        bf %tmp.241 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_16_164_16_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_16_164_16_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_72_164_16_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 161 20 ]
+        symbol [ _tides %tmp.243 161 27 33 ];
+        %tmp.243 = getv ? :_tides;
+        %tmp.244 = lgetv %i.32;
+        symbol [ i %tmp.244 161 34 35 ];
+        %tmp.245 = agetv %tmp.243 %tmp.244;
+        lputv %prev.30 %tmp.245;
+        symbol [ prev %prev.30 161 20 24 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 162 20 ]
+        symbol [ _tides %tmp.247 162 27 33 ];
+        %tmp.247 = getv ? :_tides;
+        %tmp.248 = lgetv %i.32;
+        symbol [ i %tmp.248 162 34 35 ];
+        %tmp.249 = 1;
+        %tmp.250 = add %tmp.248 %tmp.249;
+        %tmp.251 = agetv %tmp.247 %tmp.250;
+        lputv %next.31 %tmp.251;
+        symbol [ next %next.31 162 20 24 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 163 20 ]
+        goto break @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_72_164_16_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_16_164_16_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_160_16_164_16_if_end:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_56_165_12_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_incr:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 159 ]
+        %tmp.254 = lgetv %i.32;
+        symbol [ i %tmp.254 159 51 52 ];
+        %tmp.255 = add %tmp.254 1;
+        lputv %i.32 %tmp.255;
+        symbol [ i %i.32 159 51 52 ];
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_test;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_159_12_165_12_for_end:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_158_40_166_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_158_13_166_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_158_13_166_8_if_end:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_154_8_166_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 169 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %factor.33 = local;
+        symbol [ factor %factor.33 169 12 18 ];
+        %tmp.256 = 0.0;
+        lputv %factor.33 %tmp.256;
+        symbol [ factor %factor.33 169 12 18 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 170 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_170_8_172_8_if_stmt:
+        %tmp.257 = lgetv %next.31;
+        symbol [ next %tmp.257 170 12 16 ];
+        %tmp.258 = "time";
+        %tmp.259 = agetv %tmp.257 %tmp.258;
+        %tmp.260 = lgetv %prev.30;
+        symbol [ prev %tmp.260 170 28 32 ];
+        %tmp.261 = "time";
+        %tmp.262 = agetv %tmp.260 %tmp.261;
+        %tmp.263 = ne %tmp.259 %tmp.262;
+        bf %tmp.263 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_170_8_172_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_170_8_172_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_170_42_172_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 171 12 ]
+        %tmp.264 = lgetv %t.29;
+        symbol [ t %tmp.264 171 22 23 ];
+        %tmp.265 = lgetv %prev.30;
+        symbol [ prev %tmp.265 171 26 30 ];
+        %tmp.266 = "time";
+        %tmp.267 = agetv %tmp.265 %tmp.266;
+        %tmp.268 = sub %tmp.264 %tmp.267;
+        %tmp.269 = lgetv %next.31;
+        symbol [ next %tmp.269 171 43 47 ];
+        %tmp.270 = "time";
+        %tmp.271 = agetv %tmp.269 %tmp.270;
+        %tmp.272 = lgetv %prev.30;
+        symbol [ prev %tmp.272 171 58 62 ];
+        %tmp.273 = "time";
+        %tmp.274 = agetv %tmp.272 %tmp.273;
+        %tmp.275 = sub %tmp.271 %tmp.274;
+        %tmp.276 = div %tmp.268 %tmp.275;
+        lputv %factor.33 %tmp.276;
+        symbol [ factor %factor.33 171 12 18 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_170_42_172_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_170_8_172_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_170_8_172_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 173 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %cosFactor.34 = local;
+        symbol [ cosFactor %cosFactor.34 173 12 21 ];
+        %tmp.277 = 1;
+        symbol [ Math %tmp.278 173 29 33 ];
+        %tmp.278 = getm $.Toybox.Math;
+        symbol [ cos %tmp.279 173 34 37 ];
+        %tmp.279 = getv function %tmp.278 :cos;
+        %tmp.280 = lgetv %factor.33;
+        symbol [ factor %tmp.280 173 38 44 ];
+        symbol [ Math %tmp.281 173 47 51 ];
+        %tmp.281 = getm $.Toybox.Math;
+        symbol [ PI %tmp.282 173 52 54 ];
+        %tmp.282 = getv %tmp.281 :PI;
+        %tmp.283 = mul %tmp.280 %tmp.282;
+        %tmp.284 = invoke %tmp.278 %tmp.279(%tmp.283);
+        %tmp.285 = sub %tmp.277 %tmp.284;
+        %tmp.286 = 2.0;
+        %tmp.287 = div %tmp.285 %tmp.286;
+        lputv %cosFactor.34 %tmp.287;
+        symbol [ cosFactor %cosFactor.34 173 12 21 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 174 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %height.35 = local;
+        symbol [ height %height.35 174 12 18 ];
+        %tmp.288 = lgetv %prev.30;
+        symbol [ prev %tmp.288 174 21 25 ];
+        %tmp.289 = "height";
+        %tmp.290 = agetv %tmp.288 %tmp.289;
+        %tmp.291 = 1;
+        %tmp.292 = lgetv %cosFactor.34;
+        symbol [ cosFactor %tmp.292 174 43 52 ];
+        %tmp.293 = sub %tmp.291 %tmp.292;
+        %tmp.294 = mul %tmp.290 %tmp.293;
+        %tmp.295 = lgetv %next.31;
+        symbol [ next %tmp.295 174 56 60 ];
+        %tmp.296 = "height";
+        %tmp.297 = agetv %tmp.295 %tmp.296;
+        %tmp.298 = lgetv %cosFactor.34;
+        symbol [ cosFactor %tmp.298 174 73 82 ];
+        %tmp.299 = mul %tmp.297 %tmp.298;
+        %tmp.300 = add %tmp.294 %tmp.299;
+        lputv %height.35 %tmp.300;
+        symbol [ height %height.35 174 12 18 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 177 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %norm.36 = local;
+        symbol [ norm %norm.36 177 12 16 ];
+        %tmp.301 = 0.0;
+        lputv %norm.36 %tmp.301;
+        symbol [ norm %norm.36 177 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 178 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_178_8_180_8_if_stmt:
+        %tmp.302 = lgetv %maxH.25;
+        symbol [ maxH %tmp.302 178 12 16 ];
+        %tmp.303 = lgetv %minH.24;
+        symbol [ minH %tmp.303 178 20 24 ];
+        %tmp.304 = ne %tmp.302 %tmp.303;
+        bf %tmp.304 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_178_8_180_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_178_8_180_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_178_26_180_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 179 12 ]
+        %tmp.305 = lgetv %height.35;
+        symbol [ height %tmp.305 179 20 26 ];
+        %tmp.306 = lgetv %minH.24;
+        symbol [ minH %tmp.306 179 29 33 ];
+        %tmp.307 = sub %tmp.305 %tmp.306;
+        %tmp.308 = lgetv %maxH.25;
+        symbol [ maxH %tmp.308 179 38 42 ];
+        %tmp.309 = lgetv %minH.24;
+        symbol [ minH %tmp.309 179 45 49 ];
+        %tmp.310 = sub %tmp.308 %tmp.309;
+        %tmp.311 = div %tmp.307 %tmp.310;
+        lputv %norm.36 %tmp.311;
+        symbol [ norm %norm.36 179 12 16 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_178_26_180_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_178_8_180_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_178_8_180_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 181 12 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %barH.37 = local;
+        symbol [ barH %barH.37 181 16 20 ];
+        %tmp.312 = lgetv %norm.36;
+        symbol [ norm %tmp.312 181 23 27 ];
+        %tmp.313 = lgetv %BAR_AREA_H.2;
+        symbol [ BAR_AREA_H %tmp.313 181 30 40 ];
+        %tmp.314 = mul %tmp.312 %tmp.313;
+        lputv %barH.37 %tmp.314;
+        symbol [ barH %barH.37 181 16 20 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 182 12 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_182_12_184_12_if_stmt:
+        %tmp.315 = lgetv %barH.37;
+        symbol [ barH %tmp.315 182 16 20 ];
+        %tmp.316 = lgetv %MIN_BAR_HEIGHT.6;
+        symbol [ MIN_BAR_HEIGHT %tmp.316 182 23 37 ];
+        %tmp.317 = lt %tmp.315 %tmp.316;
+        bf %tmp.317 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_182_12_184_12_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_182_12_184_12_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_182_39_184_12_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 183 16 ]
+        %tmp.318 = lgetv %MIN_BAR_HEIGHT.6;
+        symbol [ MIN_BAR_HEIGHT %tmp.318 183 23 37 ];
+        lputv %barH.37 %tmp.318;
+        symbol [ barH %barH.37 183 16 20 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_182_39_184_12_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_182_12_184_12_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_182_12_184_12_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 187 12 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %y.38 = local;
+        symbol [ y %y.38 187 16 17 ];
+        %tmp.319 = lgetv %bottomY.9;
+        symbol [ bottomY %tmp.319 187 20 27 ];
+        %tmp.320 = lgetv %barH.37;
+        symbol [ barH %tmp.320 187 30 34 ];
+        %tmp.321 = sub %tmp.319 %tmp.320;
+        lputv %y.38 %tmp.321;
+        symbol [ y %y.38 187 16 17 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 190 12 ]
+        symbol [ Math %tmp.322 190 16 20 ];
+        %tmp.322 = getm $.Toybox.Math;
+        symbol [ floor %tmp.323 190 21 26 ];
+        %tmp.323 = getv function %tmp.322 :floor;
+        %tmp.324 = lgetv %y.38;
+        symbol [ y %tmp.324 190 27 28 ];
+        %tmp.325 = invoke %tmp.322 %tmp.323(%tmp.324);
+        lputv %y.38 %tmp.325;
+        symbol [ y %y.38 190 12 13 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 191 12 ]
+        symbol [ Math %tmp.326 191 19 23 ];
+        %tmp.326 = getm $.Toybox.Math;
+        symbol [ ceil %tmp.327 191 24 28 ];
+        %tmp.327 = getv function %tmp.326 :ceil;
+        %tmp.328 = lgetv %bottomY.9;
+        symbol [ bottomY %tmp.328 191 29 36 ];
+        %tmp.329 = lgetv %y.38;
+        symbol [ y %tmp.329 191 39 40 ];
+        %tmp.330 = sub %tmp.328 %tmp.329;
+        %tmp.331 = invoke %tmp.326 %tmp.327(%tmp.330);
+        lputv %barH.37 %tmp.331;
+        symbol [ barH %barH.37 191 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 193 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %centerX.39 = local;
+        symbol [ centerX %centerX.39 193 12 19 ];
+        %tmp.332 = lgetv %screenW.7;
+        symbol [ screenW %tmp.332 193 22 29 ];
+        %tmp.333 = 2;
+        %tmp.334 = div %tmp.332 %tmp.333;
+        lputv %centerX.39 %tmp.334;
+        symbol [ centerX %centerX.39 193 12 19 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 197 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %nowBarIndex.40 = local;
+        symbol [ nowBarIndex %nowBarIndex.40 197 12 23 ];
+        %tmp.335 = lgetv %screenW.7;
+        symbol [ screenW %tmp.335 197 27 34 ];
+        %tmp.336 = 2;
+        %tmp.337 = div %tmp.335 %tmp.336;
+        %tmp.338 = lgetv %BAR_WIDTH.3;
+        symbol [ BAR_WIDTH %tmp.338 197 42 51 ];
+        %tmp.339 = div %tmp.337 %tmp.338;
+        lputv %nowBarIndex.40 %tmp.339;
+        symbol [ nowBarIndex %nowBarIndex.40 197 12 23 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 200 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop" ]
+        %currentBarIndex.41 = local;
+        symbol [ currentBarIndex %currentBarIndex.41 200 12 27 ];
+        %tmp.340 = lgetv %x.28;
+        symbol [ x %tmp.340 200 30 31 ];
+        %tmp.341 = lgetv %BAR_WIDTH.3;
+        symbol [ BAR_WIDTH %tmp.341 200 34 43 ];
+        %tmp.342 = div %tmp.340 %tmp.341;
+        lputv %currentBarIndex.41 %tmp.342;
+        symbol [ currentBarIndex %currentBarIndex.41 200 12 27 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 201 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_8_205_8_if_stmt:
+        %tmp.343 = lgetv %currentBarIndex.41;
+        symbol [ currentBarIndex %tmp.343 201 12 27 ];
+        %tmp.344 = lgetv %nowBarIndex.40;
+        symbol [ nowBarIndex %tmp.344 201 31 42 ];
+        %tmp.345 = eq %tmp.343 %tmp.344;
+        bf %tmp.345 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_8_205_8_if_else_false;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_8_205_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_44_203_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 202 12 ]
+        %tmp.346 = lgetv %dc;
+        symbol [ dc %tmp.346 202 12 14 ];
+        symbol [ setColor %tmp.347 202 15 23 ];
+        %tmp.347 = getv function %tmp.346 :setColor;
+        symbol [ Graphics %tmp.348 202 24 32 ];
+        %tmp.348 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.349 202 33 42 ];
+        %tmp.349 = getv %tmp.348 :COLOR_RED;
+        symbol [ Graphics %tmp.350 202 44 52 ];
+        %tmp.350 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.351 202 53 70 ];
+        %tmp.351 = getv %tmp.350 :COLOR_TRANSPARENT;
+        invoke %tmp.346 %tmp.347(%tmp.349, %tmp.351);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_44_203_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_8_205_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_8_205_8_if_else_false:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_203_15_205_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 204 12 ]
+        %tmp.352 = lgetv %dc;
+        symbol [ dc %tmp.352 204 12 14 ];
+        symbol [ setColor %tmp.353 204 15 23 ];
+        %tmp.353 = getv function %tmp.352 :setColor;
+        symbol [ Graphics %tmp.354 204 24 32 ];
+        %tmp.354 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.355 204 33 46 ];
+        %tmp.355 = getv %tmp.354 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.356 204 48 56 ];
+        %tmp.356 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.357 204 57 74 ];
+        %tmp.357 = getv %tmp.356 :COLOR_TRANSPARENT;
+        invoke %tmp.352 %tmp.353(%tmp.355, %tmp.357);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_203_15_205_8_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_201_8_205_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 208 8 ]
+        %tmp.358 = lgetv %dc;
+        symbol [ dc %tmp.358 208 8 10 ];
+        symbol [ fillRectangle %tmp.359 208 11 24 ];
+        %tmp.359 = getv function %tmp.358 :fillRectangle;
+        %tmp.360 = lgetv %x.28;
+        symbol [ x %tmp.360 208 25 26 ];
+        %tmp.361 = lgetv %y.38;
+        symbol [ y %tmp.361 208 28 29 ];
+        %tmp.362 = lgetv %BAR_WIDTH.3;
+        symbol [ BAR_WIDTH %tmp.362 208 31 40 ];
+        %tmp.363 = lgetv %GAP_WIDTH.4;
+        symbol [ GAP_WIDTH %tmp.363 208 43 52 ];
+        %tmp.364 = sub %tmp.362 %tmp.363;
+        %tmp.365 = lgetv %barH.37;
+        symbol [ barH %tmp.365 208 54 58 ];
+        invoke %tmp.358 %tmp.359(%tmp.360, %tmp.361, %tmp.364, %tmp.365);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_49_212_4_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_incr:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 145 ]
+        %tmp.366 = lgetv %x.28;
+        symbol [ x %tmp.366 145 33 34 ];
+        %tmp.367 = lgetv %BAR_WIDTH.3;
+        symbol [ BAR_WIDTH %tmp.367 145 38 47 ];
+        %tmp.368 = add %tmp.366 %tmp.367;
+        lputv %x.28 %tmp.368;
+        symbol [ x %x.28 145 33 34 ];
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_test;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_145_4_212_4_for_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 215 4 ]
+        %tmp.369 = lgetv %dc;
+        symbol [ dc %tmp.369 215 4 6 ];
+        symbol [ setColor %tmp.370 215 7 15 ];
+        %tmp.370 = getv function %tmp.369 :setColor;
+        symbol [ Graphics %tmp.371 215 16 24 ];
+        %tmp.371 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.372 215 25 34 ];
+        %tmp.372 = getv %tmp.371 :COLOR_RED;
+        symbol [ Graphics %tmp.373 215 36 44 ];
+        %tmp.373 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.374 215 45 62 ];
+        %tmp.374 = getv %tmp.373 :COLOR_TRANSPARENT;
+        invoke %tmp.369 %tmp.370(%tmp.372, %tmp.374);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 216 4 ]
+        for @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_test @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_incr @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_init:
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_begin" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_end" ]
+        %i.42 = local;
+        symbol [ i %i.42 216 13 14 ];
+        %tmp.375 = 0;
+        lputv %i.42 %tmp.375;
+        symbol [ i %i.42 216 13 14 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_test:
+        %tmp.376 = lgetv %i.42;
+        symbol [ i %tmp.376 216 20 21 ];
+        symbol [ _tides %tmp.378 216 24 30 ];
+        %tmp.378 = getv ? :_tides;
+        symbol [ size %tmp.379 216 31 35 ];
+        %tmp.379 = getv function %tmp.378 :size;
+        %tmp.380 = invoke %tmp.378 %tmp.379();
+        %tmp.381 = lt %tmp.376 %tmp.380;
+        bf %tmp.381 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_begin:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 217 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_stop" ]
+        %t.43 = local;
+        symbol [ t %t.43 217 12 13 ];
+        symbol [ _tides %tmp.383 217 16 22 ];
+        %tmp.383 = getv ? :_tides;
+        %tmp.384 = lgetv %i.42;
+        symbol [ i %tmp.384 217 23 24 ];
+        %tmp.385 = agetv %tmp.383 %tmp.384;
+        lputv %t.43 %tmp.385;
+        symbol [ t %t.43 217 12 13 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 218 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_stop" ]
+        %x.44 = local;
+        symbol [ x %x.44 218 12 13 ];
+        %tmp.386 = lgetv %t.43;
+        symbol [ t %tmp.386 218 18 19 ];
+        %tmp.387 = "time";
+        %tmp.388 = agetv %tmp.386 %tmp.387;
+        %tmp.389 = lgetv %windowStart.21;
+        symbol [ windowStart %tmp.389 218 30 41 ];
+        %tmp.390 = sub %tmp.388 %tmp.389;
+        %tmp.391 = lgetv %duration.23;
+        symbol [ duration %tmp.391 218 45 53 ];
+        %tmp.392 = div %tmp.390 %tmp.391;
+        %tmp.393 = lgetv %screenW.7;
+        symbol [ screenW %tmp.393 218 57 64 ];
+        %tmp.394 = mul %tmp.392 %tmp.393;
+        lputv %x.44 %tmp.394;
+        symbol [ x %x.44 218 12 13 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 220 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_stop" ]
+        %norm.45 = local;
+        symbol [ norm %norm.45 220 12 16 ];
+        %tmp.395 = 0.0;
+        lputv %norm.45 %tmp.395;
+        symbol [ norm %norm.45 220 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 221 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_221_8_223_8_if_stmt:
+        %tmp.396 = lgetv %maxH.25;
+        symbol [ maxH %tmp.396 221 12 16 ];
+        %tmp.397 = lgetv %minH.24;
+        symbol [ minH %tmp.397 221 20 24 ];
+        %tmp.398 = ne %tmp.396 %tmp.397;
+        bf %tmp.398 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_221_8_223_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_221_8_223_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_221_26_223_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 222 12 ]
+        %tmp.399 = lgetv %t.43;
+        symbol [ t %tmp.399 222 20 21 ];
+        %tmp.400 = "height";
+        %tmp.401 = agetv %tmp.399 %tmp.400;
+        %tmp.402 = lgetv %minH.24;
+        symbol [ minH %tmp.402 222 34 38 ];
+        %tmp.403 = sub %tmp.401 %tmp.402;
+        %tmp.404 = lgetv %maxH.25;
+        symbol [ maxH %tmp.404 222 43 47 ];
+        %tmp.405 = lgetv %minH.24;
+        symbol [ minH %tmp.405 222 50 54 ];
+        %tmp.406 = sub %tmp.404 %tmp.405;
+        %tmp.407 = div %tmp.403 %tmp.406;
+        lputv %norm.45 %tmp.407;
+        symbol [ norm %norm.45 222 12 16 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_221_26_223_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_221_8_223_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_221_8_223_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 224 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_stop" ]
+        %barH.46 = local;
+        symbol [ barH %barH.46 224 12 16 ];
+        %tmp.408 = lgetv %norm.45;
+        symbol [ norm %tmp.408 224 19 23 ];
+        %tmp.409 = lgetv %BAR_AREA_H.2;
+        symbol [ BAR_AREA_H %tmp.409 224 26 36 ];
+        %tmp.410 = mul %tmp.408 %tmp.409;
+        lputv %barH.46 %tmp.410;
+        symbol [ barH %barH.46 224 12 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 225 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_225_8_227_8_if_stmt:
+        %tmp.411 = lgetv %barH.46;
+        symbol [ barH %tmp.411 225 12 16 ];
+        %tmp.412 = lgetv %MIN_BAR_HEIGHT.6;
+        symbol [ MIN_BAR_HEIGHT %tmp.412 225 19 33 ];
+        %tmp.413 = lt %tmp.411 %tmp.412;
+        bf %tmp.413 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_225_8_227_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_225_8_227_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_225_35_227_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 226 12 ]
+        %tmp.414 = lgetv %MIN_BAR_HEIGHT.6;
+        symbol [ MIN_BAR_HEIGHT %tmp.414 226 19 33 ];
+        lputv %barH.46 %tmp.414;
+        symbol [ barH %barH.46 226 12 16 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_225_35_227_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_225_8_227_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_225_8_227_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 228 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_stop" ]
+        %y.47 = local;
+        symbol [ y %y.47 228 12 13 ];
+        %tmp.415 = lgetv %bottomY.9;
+        symbol [ bottomY %tmp.415 228 17 24 ];
+        %tmp.416 = lgetv %barH.46;
+        symbol [ barH %tmp.416 228 27 31 ];
+        %tmp.417 = sub %tmp.415 %tmp.416;
+        %tmp.418 = 2;
+        %tmp.419 = add %tmp.417 %tmp.418;
+        lputv %y.47 %tmp.419;
+        symbol [ y %y.47 228 12 13 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_44_231_4_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_incr:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 216 ]
+        %tmp.422 = lgetv %i.42;
+        symbol [ i %tmp.422 216 39 40 ];
+        %tmp.423 = add %tmp.422 1;
+        lputv %i.42 %tmp.423;
+        symbol [ i %i.42 216 39 40 ];
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_test;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_216_4_231_4_for_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 234 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop" ]
+        %centerX.48 = local;
+        symbol [ centerX %centerX.48 234 8 15 ];
+        %tmp.424 = lgetv %screenW.7;
+        symbol [ screenW %tmp.424 234 18 25 ];
+        %tmp.425 = 2;
+        %tmp.426 = div %tmp.424 %tmp.425;
+        lputv %centerX.48 %tmp.426;
+        symbol [ centerX %centerX.48 234 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 235 4 ]
+        %tmp.427 = lgetv %dc;
+        symbol [ dc %tmp.427 235 4 6 ];
+        symbol [ setColor %tmp.428 235 7 15 ];
+        %tmp.428 = getv function %tmp.427 :setColor;
+        symbol [ Graphics %tmp.429 235 16 24 ];
+        %tmp.429 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.430 235 25 34 ];
+        %tmp.430 = getv %tmp.429 :COLOR_RED;
+        symbol [ Graphics %tmp.431 235 36 44 ];
+        %tmp.431 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.432 235 45 62 ];
+        %tmp.432 = getv %tmp.431 :COLOR_TRANSPARENT;
+        invoke %tmp.427 %tmp.428(%tmp.430, %tmp.432);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_88_37_237_0_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 239; @symbol_functiondef = [interpCos,239,9,18]; @symbol_param<0> = [a,239,19,20]; @symbol_param<0>_type<0> = [Float,239,24,29]; @symbol_param<1> = [b,239,31,32]; @symbol_param<1>_type<0> = [Float,239,36,41]; @symbol_param<2> = [t,239,43,44]; @symbol_param<2>_type<0> = [Float,239,48,53]; @symbol_return<0> = [Float,239,58,63]; ]
+    function interpCos(a as Float, b as Float, t as Float) as Float {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_239_64_242_0_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 240 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_239_64_242_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_239_64_242_0_stop" ]
+        %mu.1 = local;
+        symbol [ mu %mu.1 240 8 10 ];
+        %tmp.1 = 1;
+        symbol [ Math %tmp.2 240 18 22 ];
+        %tmp.2 = getm $.Toybox.Math;
+        symbol [ cos %tmp.3 240 23 26 ];
+        %tmp.3 = getv function %tmp.2 :cos;
+        %tmp.4 = lgetv %t;
+        symbol [ t %tmp.4 240 27 28 ];
+        symbol [ Math %tmp.5 240 31 35 ];
+        %tmp.5 = getm $.Toybox.Math;
+        symbol [ PI %tmp.6 240 36 38 ];
+        %tmp.6 = getv %tmp.5 :PI;
+        %tmp.7 = mul %tmp.4 %tmp.6;
+        %tmp.8 = invoke %tmp.2 %tmp.3(%tmp.7);
+        %tmp.9 = sub %tmp.1 %tmp.8;
+        %tmp.10 = 2;
+        %tmp.11 = div %tmp.9 %tmp.10;
+        lputv %mu.1 %tmp.11;
+        symbol [ mu %mu.1 240 8 10 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 241 4 ]
+        %tmp.12 = lgetv %a;
+        symbol [ a %tmp.12 241 12 13 ];
+        %tmp.13 = 1;
+        %tmp.14 = lgetv %mu.1;
+        symbol [ mu %tmp.14 241 21 23 ];
+        %tmp.15 = sub %tmp.13 %tmp.14;
+        %tmp.16 = mul %tmp.12 %tmp.15;
+        %tmp.17 = lgetv %b;
+        symbol [ b %tmp.17 241 27 28 ];
+        %tmp.18 = lgetv %mu.1;
+        symbol [ mu %tmp.18 241 31 33 ];
+        %tmp.19 = mul %tmp.17 %tmp.18;
+        %tmp.20 = add %tmp.16 %tmp.19;
+        ret %tmp.20;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_239_64_242_0_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 245; @symbol_functiondef = [drawWind,245,9,17]; @symbol_param<0> = [dc,245,18,20]; @symbol_param<0>_type<0> = [Dc,245,24,26]; ]
+    function drawWind(dc as Dc) as Void {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_245_36_317_0_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 247 6 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_245_36_317_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_245_36_317_0_stop" ]
+        %windReadings.1 = local;
+        symbol [ windReadings %windReadings.1 247 10 22 ];
+        symbol [ _windData %tmp.2 247 25 34 ];
+        %tmp.2 = getv ? :_windData;
+        lputv %windReadings.1 %tmp.2;
+        symbol [ windReadings %windReadings.1 247 10 22 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 274 4 ]
+        %tmp.3 = lgetv %windReadings.1;
+        symbol [ windReadings %tmp.3 274 19 31 ];
+        lputv %windReadings.1 %tmp.3;
+        symbol [ windReadings %windReadings.1 274 4 16 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 277 4 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_277_4_316_2_if_stmt:
+        %tmp.4 = lgetv %windReadings.1;
+        symbol [ windReadings %tmp.4 277 8 20 ];
+        symbol [ size %tmp.5 277 21 25 ];
+        %tmp.5 = getv function %tmp.4 :size;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        %tmp.7 = 0;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        bf %tmp.8 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_277_4_316_2_if_else_false;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_277_4_316_2_if_true:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_277_4_316_2_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_277_4_316_2_if_else_false:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_280_11_316_2_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 282 0 ]
+        for @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_test @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_incr @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_init:
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_begin" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_end" ]
+        %i.2 = local;
+        symbol [ i %i.2 282 9 10 ];
+        %tmp.9 = 0;
+        lputv %i.2 %tmp.9;
+        symbol [ i %i.2 282 9 10 ];
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_test:
+        %tmp.10 = lgetv %i.2;
+        symbol [ i %tmp.10 282 16 17 ];
+        %tmp.11 = lgetv %windReadings.1;
+        symbol [ windReadings %tmp.11 282 20 32 ];
+        symbol [ size %tmp.12 282 33 37 ];
+        %tmp.12 = getv function %tmp.11 :size;
+        %tmp.13 = invoke %tmp.11 %tmp.12();
+        %tmp.14 = lt %tmp.10 %tmp.13;
+        bf %tmp.14 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_begin:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 284 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop" ]
+        %reading.3 = local;
+        symbol [ reading %reading.3 284 8 15 ];
+        %tmp.15 = lgetv %windReadings.1;
+        symbol [ windReadings %tmp.15 284 18 30 ];
+        %tmp.16 = lgetv %i.2;
+        symbol [ i %tmp.16 284 31 32 ];
+        %tmp.17 = agetv %tmp.15 %tmp.16;
+        lputv %reading.3 %tmp.17;
+        symbol [ reading %reading.3 284 8 15 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 285 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop" ]
+        %avg.4 = local;
+        symbol [ avg %avg.4 285 8 11 ];
+        %tmp.18 = lgetv %reading.3;
+        symbol [ reading %tmp.18 285 14 21 ];
+        %tmp.19 = "avg";
+        %tmp.20 = agetv %tmp.18 %tmp.19;
+        lputv %avg.4 %tmp.20;
+        symbol [ avg %avg.4 285 8 11 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 286 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop" ]
+        %dir.5 = local;
+        symbol [ dir %dir.5 286 8 11 ];
+        %tmp.21 = lgetv %reading.3;
+        symbol [ reading %tmp.21 286 14 21 ];
+        %tmp.22 = "dir";
+        %tmp.23 = agetv %tmp.21 %tmp.22;
+        lputv %dir.5 %tmp.23;
+        symbol [ dir %dir.5 286 8 11 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 288 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop" ]
+        %textX.6 = local;
+        symbol [ textX %textX.6 288 8 13 ];
+        %tmp.24 = lgetv %dc;
+        symbol [ dc %tmp.24 288 17 19 ];
+        symbol [ getWidth %tmp.25 288 20 28 ];
+        %tmp.25 = getv function %tmp.24 :getWidth;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        %tmp.27 = 2;
+        %tmp.28 = div %tmp.26 %tmp.27;
+        %tmp.29 = 30;
+        %tmp.30 = sub %tmp.28 %tmp.29;
+        lputv %textX.6 %tmp.30;
+        symbol [ textX %textX.6 288 8 13 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 289 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop" ]
+        %textY.7 = local;
+        symbol [ textY %textY.7 289 8 13 ];
+        %tmp.31 = lgetv %dc;
+        symbol [ dc %tmp.31 289 17 19 ];
+        symbol [ getHeight %tmp.32 289 20 29 ];
+        %tmp.32 = getv function %tmp.31 :getHeight;
+        %tmp.33 = invoke %tmp.31 %tmp.32();
+        %tmp.34 = 2;
+        %tmp.35 = div %tmp.33 %tmp.34;
+        lputv %textY.7 %tmp.35;
+        symbol [ textY %textY.7 289 8 13 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 290 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop" ]
+        %lineHeight.8 = local;
+        symbol [ lineHeight %lineHeight.8 290 8 18 ];
+        %tmp.36 = 26;
+        lputv %lineHeight.8 %tmp.36;
+        symbol [ lineHeight %lineHeight.8 290 8 18 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 291 4 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop" ]
+        %dirOffset.9 = local;
+        symbol [ dirOffset %dirOffset.9 291 8 17 ];
+        %tmp.37 = 60;
+        lputv %dirOffset.9 %tmp.37;
+        symbol [ dirOffset %dirOffset.9 291 8 17 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 296 4 ]
+        %tmp.38 = lgetv %dc;
+        symbol [ dc %tmp.38 296 4 6 ];
+        symbol [ setColor %tmp.39 296 7 15 ];
+        %tmp.39 = getv function %tmp.38 :setColor;
+        symbol [ Graphics %tmp.40 296 16 24 ];
+        %tmp.40 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.41 296 25 38 ];
+        %tmp.41 = getv %tmp.40 :COLOR_DK_GRAY;
+        symbol [ Graphics %tmp.42 296 40 48 ];
+        %tmp.42 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.43 296 49 66 ];
+        %tmp.43 = getv %tmp.42 :COLOR_TRANSPARENT;
+        invoke %tmp.38 %tmp.39(%tmp.41, %tmp.43);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 297 4 ]
+        %tmp.44 = lgetv %dc;
+        symbol [ dc %tmp.44 297 4 6 ];
+        symbol [ drawText %tmp.45 297 7 15 ];
+        %tmp.45 = getv function %tmp.44 :drawText;
+        %tmp.46 = lgetv %textX.6;
+        symbol [ textX %tmp.46 298 8 13 ];
+        %tmp.47 = lgetv %textY.7;
+        symbol [ textY %tmp.47 299 8 13 ];
+        %tmp.48 = lgetv %i.2;
+        symbol [ i %tmp.48 299 17 18 ];
+        %tmp.49 = lgetv %lineHeight.8;
+        symbol [ lineHeight %tmp.49 299 21 31 ];
+        %tmp.50 = mul %tmp.48 %tmp.49;
+        %tmp.51 = add %tmp.47 %tmp.50;
+        symbol [ Graphics %tmp.52 300 8 16 ];
+        %tmp.52 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.53 300 17 28 ];
+        %tmp.53 = getv %tmp.52 :FONT_MEDIUM;
+        %tmp.54 = lgetv %avg.4;
+        symbol [ avg %tmp.54 301 8 11 ];
+        symbol [ Graphics %tmp.55 302 8 16 ];
+        %tmp.55 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.56 302 17 34 ];
+        %tmp.56 = getv %tmp.55 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.44 %tmp.45(%tmp.46, %tmp.51, %tmp.53, %tmp.54, %tmp.56);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 306 4 ]
+        %tmp.57 = lgetv %dc;
+        symbol [ dc %tmp.57 306 4 6 ];
+        symbol [ setColor %tmp.58 306 7 15 ];
+        %tmp.58 = getv function %tmp.57 :setColor;
+        symbol [ Graphics %tmp.59 306 16 24 ];
+        %tmp.59 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLUE %tmp.60 306 25 35 ];
+        %tmp.60 = getv %tmp.59 :COLOR_BLUE;
+        symbol [ Graphics %tmp.61 306 37 45 ];
+        %tmp.61 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.62 306 46 63 ];
+        %tmp.62 = getv %tmp.61 :COLOR_TRANSPARENT;
+        invoke %tmp.57 %tmp.58(%tmp.60, %tmp.62);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 307 4 ]
+        %tmp.63 = lgetv %dc;
+        symbol [ dc %tmp.63 307 4 6 ];
+        symbol [ drawText %tmp.64 307 7 15 ];
+        %tmp.64 = getv function %tmp.63 :drawText;
+        %tmp.65 = lgetv %textX.6;
+        symbol [ textX %tmp.65 308 8 13 ];
+        %tmp.66 = lgetv %dirOffset.9;
+        symbol [ dirOffset %tmp.66 308 16 25 ];
+        %tmp.67 = add %tmp.65 %tmp.66;
+        %tmp.68 = lgetv %textY.7;
+        symbol [ textY %tmp.68 309 8 13 ];
+        %tmp.69 = lgetv %i.2;
+        symbol [ i %tmp.69 309 17 18 ];
+        %tmp.70 = lgetv %lineHeight.8;
+        symbol [ lineHeight %tmp.70 309 21 31 ];
+        %tmp.71 = mul %tmp.69 %tmp.70;
+        %tmp.72 = add %tmp.68 %tmp.71;
+        symbol [ Graphics %tmp.73 310 8 16 ];
+        %tmp.73 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.74 310 17 28 ];
+        %tmp.74 = getv %tmp.73 :FONT_MEDIUM;
+        %tmp.75 = lgetv %dir.5;
+        symbol [ dir %tmp.75 311 8 11 ];
+        symbol [ Graphics %tmp.76 312 8 16 ];
+        %tmp.76 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.77 312 17 34 ];
+        %tmp.77 = getv %tmp.76 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.63 %tmp.64(%tmp.67, %tmp.72, %tmp.74, %tmp.75, %tmp.77);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_46_315_0_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_incr:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc" 282 ]
+        %tmp.80 = lgetv %i.2;
+        symbol [ i %tmp.80 282 41 42 ];
+        %tmp.81 = add %tmp.80 1;
+        lputv %i.2 %tmp.81;
+        symbol [ i %i.2 282 41 42 ];
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_test;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_282_0_315_0_for_end:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_280_11_316_2_stop:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_277_4_316_2_if_end:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetView_copy_mc_245_36_317_0_stop:
+    }
+}
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetView copy.mc"; @line = 1; ]
+<init> {
+}

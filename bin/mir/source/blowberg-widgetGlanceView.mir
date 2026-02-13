@@ -1,0 +1,158 @@
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Application,3,14,25]; ]
+import Toybox.Application;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Communications,5,14,28]; ]
+import Toybox.Communications;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [WatchUi,6,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 7; @symbol_importdef<0> = [Toybox,7,7,13]; @symbol_importdef<1> = [Application,7,14,25]; ]
+import Toybox.Application;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 8; @symbol_importdef<0> = [Toybox,8,7,13]; @symbol_importdef<1> = [Graphics,8,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 9; @symbol_importdef<0> = [Toybox,9,7,13]; @symbol_importdef<1> = [Lang,9,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 10; @symbol_importdef<0> = [Toybox,10,7,13]; @symbol_importdef<1> = [System,10,14,20]; ]
+import Toybox.System;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 11; @symbol_importdef<0> = [Toybox,11,7,13]; @symbol_importdef<1> = [WatchUi,11,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 12; @symbol_usingdef<0> = [Toybox,12,6,12]; @symbol_usingdef<1> = [Math,12,13,17]; ]
+using Toybox.Math;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 14; @symbol_usingdef<0> = [Toybox,14,6,12]; @symbol_usingdef<1> = [Time,14,13,17]; ]
+using Toybox.Time;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 15; @symbol_usingdef<0> = [Toybox,15,6,12]; @symbol_usingdef<1> = [Time,15,13,17]; @symbol_usingdef<2> = [Gregorian,15,18,27]; ]
+using Toybox.Time.Gregorian;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 18; glance = true; @symbol_classdef = [blowberg_widgetGlanceView,18,6,31]; @symbol_extends<0> = [WatchUi,18,40,47]; @symbol_extends<1> = [GlanceView,18,48,58]; ]
+class blowberg_widgetGlanceView extends WatchUi.GlanceView {
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 18; ]
+    <init> {
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 22 5 ]
+        symbol [ Graphics %tmp.1 22 15 23 ];
+        %tmp.1 = getm $.Toybox.Graphics;
+        symbol [ FONT_GLANCE %tmp.2 22 24 35 ];
+        %tmp.2 = getv %tmp.1 :FONT_GLANCE;
+        putv self :fontTitle %tmp.2;
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 23 5 ]
+        symbol [ Graphics %tmp.3 23 14 22 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ FONT_GLANCE_NUMBER %tmp.4 23 23 41 ];
+        %tmp.4 = getv %tmp.3 :FONT_GLANCE_NUMBER;
+        putv self :fontData %tmp.4;
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 18; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 20; @position = 5; @symbol_vardef = [width,20,5,10]; ]
+    var width;
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 20; @position = 11; @symbol_vardef = [height,20,11,17]; ]
+    var height;
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 22; @position = 5; @symbol_vardef = [fontTitle,22,5,14]; ]
+    var fontTitle;
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 23; @position = 5; @symbol_vardef = [fontData,23,5,13]; ]
+    var fontData;
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 25; @symbol_functiondef = [initialize,25,13,23]; ]
+    function initialize() as Void {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetGlanceView_mc_25_26_27_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 26 8 ]
+        symbol [ GlanceView %tmp.2 26 8 18 ];
+        %tmp.2 = getv ? :GlanceView;
+        symbol [ initialize %tmp.3 26 19 29 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetGlanceView_mc_25_26_27_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 29; @symbol_functiondef = [onLayout,29,13,21]; @symbol_param<0> = [dc,29,22,24]; ]
+    function onLayout(dc) {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetGlanceView_mc_29_26_32_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 30 5 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 30 11 13 ];
+        symbol [ getWidth %tmp.2 30 14 22 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ width ? 30 5 10 ];
+        putv self :width %tmp.3;
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 31 5 ]
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 31 12 14 ];
+        symbol [ getHeight %tmp.5 31 15 24 ];
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        symbol [ height ? 31 5 11 ];
+        putv self :height %tmp.6;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetGlanceView_mc_29_26_32_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 34; @symbol_functiondef = [onUpdate,34,13,21]; @symbol_param<0> = [dc,34,22,24]; ]
+    function onUpdate(dc) {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetGlanceView_mc_34_26_39_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 35 2 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 35 2 4 ];
+        symbol [ setColor %tmp.2 35 5 13 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 35 14 22 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.4 35 23 34 ];
+        %tmp.4 = getv %tmp.3 :COLOR_BLACK;
+        symbol [ Graphics %tmp.5 35 35 43 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 35 44 55 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 36 2 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 36 2 4 ];
+        symbol [ clear %tmp.8 36 5 10 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 37 2 ]
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 37 2 4 ];
+        symbol [ setColor %tmp.10 37 5 13 ];
+        %tmp.10 = getv function %tmp.9 :setColor;
+        symbol [ Graphics %tmp.11 37 14 22 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.12 37 23 34 ];
+        %tmp.12 = getv %tmp.11 :COLOR_WHITE;
+        symbol [ Graphics %tmp.13 37 35 43 ];
+        %tmp.13 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.14 37 44 61 ];
+        %tmp.14 = getv %tmp.13 :COLOR_TRANSPARENT;
+        invoke %tmp.9 %tmp.10(%tmp.12, %tmp.14);
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc" 38 2 ]
+        %tmp.15 = lgetv %dc;
+        symbol [ dc %tmp.15 38 2 4 ];
+        symbol [ drawText %tmp.16 38 5 13 ];
+        %tmp.16 = getv function %tmp.15 :drawText;
+        symbol [ width %tmp.18 38 14 19 ];
+        %tmp.18 = getv ? :width;
+        %tmp.19 = 2;
+        %tmp.20 = div %tmp.18 %tmp.19;
+        symbol [ height %tmp.22 38 22 28 ];
+        %tmp.22 = getv ? :height;
+        %tmp.23 = 2;
+        %tmp.24 = div %tmp.22 %tmp.23;
+        symbol [ fontTitle %tmp.26 38 31 40 ];
+        %tmp.26 = getv ? :fontTitle;
+        %tmp.27 = "Blowberg";
+        symbol [ Graphics %tmp.28 38 52 60 ];
+        %tmp.28 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.29 38 61 80 ];
+        %tmp.29 = getv %tmp.28 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.30 38 81 89 ];
+        %tmp.30 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.31 38 90 110 ];
+        %tmp.31 = getv %tmp.30 :TEXT_JUSTIFY_VCENTER;
+        %tmp.32 = bitor %tmp.29 %tmp.31;
+        invoke %tmp.15 %tmp.16(%tmp.20, %tmp.24, %tmp.26, %tmp.27, %tmp.32);
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_blowberg_widgetGlanceView_mc_34_26_39_4_stop:
+    }
+}
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/blowberg-widgetGlanceView.mc"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,4 @@
+<drawables>
+    <!--<bitmap id="iconComp" filename="wu.svg"/>-->
+    <bitmap id="iconComp" filename="CompPub.svg"/>
+</drawables>

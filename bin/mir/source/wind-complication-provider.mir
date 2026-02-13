@@ -1,0 +1,135 @@
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Complications,1,13,26]; ]
+using Toybox.Complications;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Lang,2,13,17]; ]
+using Toybox.Lang;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [System,3,13,19]; ]
+using Toybox.System;
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 5; @symbol_classdef = [WindComplicationProvider,5,6,30]; @symbol_extends<0> = [ComplicationProvider,5,39,59]; ]
+class WindComplicationProvider extends ComplicationProvider {
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 5; ]
+    <init> {
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 5; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 7; @symbol_functiondef = [initialize,7,13,23]; ]
+    function initialize() as Void {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_7_26_9_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 8 8 ]
+        symbol [ ComplicationProvider %tmp.2 8 8 28 ];
+        %tmp.2 = getv ? :ComplicationProvider;
+        symbol [ initialize %tmp.3 8 29 39 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_7_26_9_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 11; @symbol_functiondef = [getSupportedTypes,11,13,30]; @symbol_return<0> = [Array,11,36,41]; @symbol_return<1> = [ComplicationType,11,42,58]; ]
+    function getSupportedTypes() as Array<ComplicationType> {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_11_60_16_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 12 8 ]
+        %tmp.1 = newa 2;
+        symbol [ ComplicationType %tmp.3 13 12 28 ];
+        %tmp.3 = getv ? :ComplicationType;
+        symbol [ SHORT_TEXT %tmp.4 13 29 39 ];
+        %tmp.4 = getv %tmp.3 :SHORT_TEXT;
+        %tmp.5 = dup %tmp.1;
+        %tmp.6 = aputv %tmp.5 0 %tmp.4;
+        symbol [ ComplicationType %tmp.8 14 12 28 ];
+        %tmp.8 = getv ? :ComplicationType;
+        symbol [ LONG_TEXT %tmp.9 14 29 38 ];
+        %tmp.9 = getv %tmp.8 :LONG_TEXT;
+        %tmp.10 = dup %tmp.6;
+        %tmp.11 = aputv %tmp.10 1 %tmp.9;
+        ret %tmp.11;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_11_60_16_4_stop:
+    }
+    [ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 18; @symbol_functiondef = [onRequest,18,13,22]; @symbol_param<0> = [complicationType,18,23,39]; @symbol_param<0>_type<0> = [ComplicationType,18,43,59]; @symbol_return<0> = [ComplicationData,19,11,27]; ]
+    function onRequest(complicationType as ComplicationType) as ComplicationData {
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_19_28_39_4_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 22 8 ]
+        [ "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_19_28_39_4_start" "_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_19_28_39_4_stop" ]
+        %windSpeed.1 = local;
+        symbol [ windSpeed %windSpeed.1 22 12 21 ];
+        %tmp.1 = 18;
+        lputv %windSpeed.1 %tmp.1;
+        symbol [ windSpeed %windSpeed.1 22 12 21 ];
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 24 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_24_8_29_8_if_stmt:
+        %tmp.2 = lgetv %complicationType;
+        symbol [ complicationType %tmp.2 24 12 28 ];
+        symbol [ ComplicationType %tmp.4 24 32 48 ];
+        %tmp.4 = getv ? :ComplicationType;
+        symbol [ SHORT_TEXT %tmp.5 24 49 59 ];
+        %tmp.5 = getv %tmp.4 :SHORT_TEXT;
+        %tmp.6 = eq %tmp.2 %tmp.5;
+        bf %tmp.6 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_24_8_29_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_24_8_29_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_24_61_29_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 25 12 ]
+        symbol [ ShortTextComplicationData %tmp.10 25 23 48 ];
+        %tmp.10 = getv ? :ShortTextComplicationData;
+        %tmp.11 = newd 2;
+        %tmp.13 = const :text;
+        symbol [ text %tmp.13 26 17 21 const ];
+        %tmp.14 = lgetv %windSpeed.1;
+        symbol [ windSpeed %tmp.14 26 25 34 ];
+        %tmp.15 = "kt";
+        %tmp.16 = add %tmp.14 %tmp.15;
+        %tmp.17 = dup %tmp.11;
+        %tmp.18 = aputv %tmp.17 %tmp.13 %tmp.16;
+        %tmp.20 = const :title;
+        symbol [ title %tmp.20 27 17 22 const ];
+        %tmp.21 = "Wind";
+        %tmp.22 = dup %tmp.18;
+        %tmp.23 = aputv %tmp.22 %tmp.20 %tmp.21;
+        %tmp.7 = newc %tmp.10 (%tmp.23);
+        ret %tmp.7;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_24_61_29_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_24_8_29_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_24_8_29_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 31 8 ]
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_31_8_36_8_if_stmt:
+        %tmp.24 = lgetv %complicationType;
+        symbol [ complicationType %tmp.24 31 12 28 ];
+        symbol [ ComplicationType %tmp.26 31 32 48 ];
+        %tmp.26 = getv ? :ComplicationType;
+        symbol [ LONG_TEXT %tmp.27 31 49 58 ];
+        %tmp.27 = getv %tmp.26 :LONG_TEXT;
+        %tmp.28 = eq %tmp.24 %tmp.27;
+        bf %tmp.28 @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_31_8_36_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_31_8_36_8_if_true:
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_31_60_36_8_start:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 32 12 ]
+        symbol [ LongTextComplicationData %tmp.32 32 23 47 ];
+        %tmp.32 = getv ? :LongTextComplicationData;
+        %tmp.33 = newd 2;
+        %tmp.35 = const :text;
+        symbol [ text %tmp.35 33 17 21 const ];
+        %tmp.36 = "Wind: ";
+        %tmp.37 = lgetv %windSpeed.1;
+        symbol [ windSpeed %tmp.37 33 36 45 ];
+        %tmp.38 = add %tmp.36 %tmp.37;
+        %tmp.39 = " knots";
+        %tmp.40 = add %tmp.38 %tmp.39;
+        %tmp.41 = dup %tmp.33;
+        %tmp.42 = aputv %tmp.41 %tmp.35 %tmp.40;
+        %tmp.44 = const :title;
+        symbol [ title %tmp.44 34 17 22 const ];
+        %tmp.45 = "Wind";
+        %tmp.46 = dup %tmp.42;
+        %tmp.47 = aputv %tmp.46 %tmp.44 %tmp.45;
+        %tmp.29 = newc %tmp.32 (%tmp.47);
+        ret %tmp.29;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_31_60_36_8_stop:
+        goto @_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_31_8_36_8_if_end;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_31_8_36_8_if_end:
+[ "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc" 38 8 ]
+        %tmp.48 = null;
+        ret %tmp.48;
+_Users_andrewtompkins_Documents_projects_garmin_apps_blowberg_blowberg_widget_source_wind_complication_provider_mc_19_28_39_4_stop:
+    }
+}
+[ @file = "/Users/andrewtompkins/Documents/projects/garmin-apps/blowberg/blowberg-widget/source/wind-complication-provider.mc"; @line = 1; ]
+<init> {
+}
